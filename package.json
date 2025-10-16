@@ -1,0 +1,15 @@
+{
+  "name": "offline-bootstrap-ai-template",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "gen": "node gen/cli.js --file public/index.html --script scripts/example.dsl",
+    "ai-gen": "node gen/ai-generator.js",
+    "ai-auto": "node gen/ai-auto.js",
+    "serve": "python3 -m http.server 5173"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
