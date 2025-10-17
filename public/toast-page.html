@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Toast-page - Bootstrap Template</title>
+    <!-- 오프라인 자산(직접 복사 필요) -->
+    <link rel="stylesheet" href="/public/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/vendor/bootstrap-icons/bootstrap-icons.css">
+    <style>
+      body { padding-bottom: 48px; }
+      .container { max-width: 1140px; }
+    </style>
+  </head>
+  <body>
+    <!-- SLOT:Navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary mb-4">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Toast Demo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+      aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0"><li class="nav-item"><a class="nav-link" href="#">홈</a></li><li class="nav-item"><a class="nav-link" href="#">알림</a></li><li class="nav-item"><a class="nav-link" href="#">설정</a></li></ul>
+    </div>
+  </div>
+</nav>
+    <main class="container py-4">
+      <!-- SLOT:Hero -->
+      <!-- SLOT:Main -->
+<div class="card h-100">
+  
+  <div class="card-body">
+    <h5 class="card-title">Toast 알림이란?</h5>
+    <p class="card-text">Bootstrap Toast는 가볍고 쉽게 커스터마이징 가능한 알림 메시지입니다. 모바일 푸시 알림과 비슷한 UI를 제공합니다.</p>
+    
+    
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast " role="alert" id="toastinfo">
+    <div class="toast-header">
+      <i class="bi bi-info-circle-fill me-2"></i>
+      <strong class="me-auto">정보</strong>
+      
+      <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+      새로운 업데이트가 있습니다
+    </div>
+  </div>
+</div>
+
+<button type="button" class="btn btn-info" onclick="new bootstrap.Toast(document.getElementById('toastinfo')).show()">
+  정보 알림 보기
+</button>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast " role="alert" id="toastwarning">
+    <div class="toast-header">
+      <i class="bi bi-exclamation-triangle-fill me-2"></i>
+      <strong class="me-auto">경고</strong>
+      <small>방금 전</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+      주의가 필요합니다
+    </div>
+  </div>
+</div>
+
+<button type="button" class="btn btn-warning" onclick="new bootstrap.Toast(document.getElementById('toastwarning')).show()">
+  경고 알림 보기
+</button>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast " role="alert" id="toastsuccess">
+    <div class="toast-header">
+      <i class="bi bi-check-circle-fill me-2"></i>
+      <strong class="me-auto">성공</strong>
+      
+      <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+      작업이 성공적으로 완료되었습니다
+    </div>
+  </div>
+</div>
+
+<button type="button" class="btn btn-success" onclick="new bootstrap.Toast(document.getElementById('toastsuccess')).show()">
+  성공 알림 보기
+</button>
+    </main>
+    <!-- SLOT:Footer -->
+
+    <script defer src="/public/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

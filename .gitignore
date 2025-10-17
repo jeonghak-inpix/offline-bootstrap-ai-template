@@ -11,6 +11,8 @@ package-lock.json
 
 # 환경 변수
 .env
+.env.*
+!env.example
 .env.local
 .env.*.local
 
@@ -93,6 +95,9 @@ coverage/
 
 # TypeScript (필요시)
 *.tsbuildinfo
+
+# RAG 문서 인덱스 (재생성 가능)
+docs/bootstrap-index.json
 
 # 기타
 .cursor/

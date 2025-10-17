@@ -7,9 +7,26 @@
     "gen": "node gen/cli.js --file public/index.html --script scripts/example.dsl",
     "ai-gen": "node gen/ai-generator.js",
     "ai-auto": "node gen/ai-auto.js",
-    "serve": "python3 -m http.server 5173"
+    "ai-rag": "node gen/ai-generator-rag.js",
+    "ai-online": "node gen/ai-generator-online.js",
+    "ai-smart": "node gen/ai-smart.js",
+    "smart-cli": "node gen/smart-cli.js",
+    "add-component": "node gen/auto-component-generator.js",
+    "docs:build": "node gen/doc-embedder.js build",
+    "docs:search": "node gen/doc-embedder.js search",
+    "serve": "python3 -m http.server 5173",
+    "format": "prettier --write \"**/*.{js,json,md,html,css}\"",
+    "format:check": "prettier --check \"**/*.{js,json,md,html,css}\"",
+    "format:docs": "prettier --write \"docs/**/*.md\"",
+    "format:html": "prettier --write \"public/**/*.html\"",
+    "lint": "eslint \"gen/**/*.js\" || true",
+    "lint:fix": "eslint \"gen/**/*.js\" --fix || true"
   },
   "dependencies": {
     "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.6.2"
   }
 }

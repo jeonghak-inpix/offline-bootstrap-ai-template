@@ -1,0 +1,176 @@
+{
+  "components": [
+    {
+      "name": "Navbar",
+      "aliases": ["네비", "헤더", "navbar", "navigation"],
+      "category": "layout",
+      "description": "상단 네비게이션 바",
+      "useCases": ["사이트 상단 메뉴", "브랜드 표시", "글로벌 네비게이션"],
+      "properties": {
+        "brand": { "type": "string", "required": true, "description": "브랜드명", "example": "MyBrand" },
+        "links": { "type": "string", "required": true, "description": "쉼표로 구분된 링크 목록", "example": "홈,소개,연락처" }
+      },
+      "slot": "Navbar",
+      "examples": [
+        "ADD Navbar TO Navbar WITH brand=\"MyShop\", links=\"홈,상품,고객센터\""
+      ]
+    },
+    {
+      "name": "Card",
+      "aliases": ["카드", "card", "KPI"],
+      "category": "content",
+      "description": "카드 형태의 콘텐츠 박스",
+      "useCases": ["제품 표시", "서비스 소개", "KPI 지표", "포트폴리오 항목"],
+      "properties": {
+        "title": { "type": "string", "required": true, "description": "카드 제목" },
+        "body": { "type": "string", "required": false, "description": "카드 본문 내용" },
+        "img": { "type": "string", "required": false, "description": "이미지 URL" },
+        "icon": { "type": "string", "required": false, "description": "Bootstrap Icon 클래스 (예: bi-star)" },
+        "action": { "type": "string", "required": false, "description": "버튼 텍스트" }
+      },
+      "slot": "Main",
+      "examples": [
+        "Card WITH title=\"제품명\" body=\"설명\" icon=\"bi-cart\" action=\"구매\"",
+        "Card WITH title=\"총 매출\" body=\"₩1.2M\" icon=\"bi-cash\""
+      ]
+    },
+    {
+      "name": "Alert",
+      "aliases": ["알림", "경고", "alert"],
+      "category": "feedback",
+      "description": "알림 메시지 박스",
+      "useCases": ["성공/실패 메시지", "경고 알림", "정보 공지"],
+      "properties": {
+        "text": { "type": "string", "required": true, "description": "알림 메시지" },
+        "title": { "type": "string", "required": false, "description": "알림 제목" },
+        "variant": { "type": "enum", "required": false, "default": "info", "values": ["primary", "secondary", "success", "danger", "warning", "info", "light", "dark"], "description": "색상 테마" },
+        "dismissible": { "type": "boolean", "required": false, "default": false, "description": "닫기 버튼 표시" }
+      },
+      "slot": "Main",
+      "examples": [
+        "ADD Alert TO Main WITH variant=\"success\", text=\"저장되었습니다\", dismissible=true",
+        "ADD Alert TO Main WITH variant=\"danger\", title=\"오류\", text=\"실패했습니다\""
+      ]
+    },
+    {
+      "name": "Form",
+      "aliases": ["폼", "입력폼", "form"],
+      "category": "input",
+      "description": "입력 폼",
+      "useCases": ["로그인", "회원가입", "문의 폼", "데이터 입력"],
+      "properties": {
+        "fields": { "type": "string", "required": true, "description": "쉼표로 구분된 필드명 (email, password, name 등)", "example": "email,password" },
+        "submitText": { "type": "string", "required": false, "default": "제출", "description": "제출 버튼 텍스트" },
+        "submitVariant": { "type": "enum", "required": false, "default": "primary", "values": ["primary", "secondary", "success", "danger"], "description": "제출 버튼 색상" }
+      },
+      "slot": "Main",
+      "autoGeneration": {
+        "email": "이메일 입력 필드 자동 생성",
+        "password": "비밀번호 입력 필드 자동 생성",
+        "name": "이름 입력 필드 자동 생성"
+      },
+      "examples": [
+        "ADD Form TO Main WITH fields=\"email,password\", submitText=\"로그인\"",
+        "ADD Form TO Main WITH fields=\"name,email,message\", submitText=\"문의하기\", submitVariant=\"success\""
+      ]
+    },
+    {
+      "name": "Accordion",
+      "aliases": ["아코디언", "접기", "accordion", "FAQ"],
+      "category": "content",
+      "description": "접었다 펼치는 아코디언",
+      "useCases": ["FAQ", "긴 콘텐츠 정리", "도움말", "접이식 메뉴"],
+      "properties": {
+        "items": { "type": "string", "required": true, "description": "파이프(|)로 구분된 항목, 각 항목은 제목:내용 형식", "example": "질문1:답변1|질문2:답변2" },
+        "id": { "type": "string", "required": true, "description": "고유 ID (중복 방지)" }
+      },
+      "slot": "Main",
+      "specialSyntax": "items 형식: 제목:내용|제목:내용 (파이프로 항목 구분, 콜론으로 제목/내용 구분)",
+      "examples": [
+        "ADD Accordion TO Main WITH id=\"faq\", items=\"배송은?:2-3일 소요|환불은?:7일 이내 가능\""
+      ]
+    },
+    {
+      "name": "Progress",
+      "aliases": ["진행바", "프로그레스", "progress"],
+      "category": "feedback",
+      "description": "진행 상태 바",
+      "useCases": ["로딩 상태", "진행률 표시", "통계 시각화", "완료율"],
+      "properties": {
+        "value": { "type": "number", "required": true, "min": 0, "max": 100, "description": "진행률 (0-100)" },
+        "variant": { "type": "enum", "required": false, "default": "primary", "values": ["primary", "secondary", "success", "danger", "warning", "info"], "description": "색상" },
+        "striped": { "type": "boolean", "required": false, "default": false, "description": "줄무늬 패턴" },
+        "animated": { "type": "boolean", "required": false, "default": false, "description": "애니메이션 효과" },
+        "showLabel": { "type": "boolean", "required": false, "default": false, "description": "퍼센트 표시" }
+      },
+      "slot": "Main",
+      "examples": [
+        "ADD Progress TO Main WITH value=75, variant=\"success\", striped=true, animated=true",
+        "ADD Progress TO Main WITH value=50, showLabel=true"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "name": "대시보드",
+      "description": "관리자 대시보드 레이아웃",
+      "components": ["Navbar", "Jumbotron", "Card", "Table"],
+      "structure": "네비게이션 + 히어로 + KPI 카드 그리드 + 데이터 테이블",
+      "example": "관리자 대시보드. 네비에 Admin, 히어로에 통계, KPI 카드 4개, 주문 테이블"
+    },
+    {
+      "name": "로그인 페이지",
+      "description": "사용자 인증 페이지",
+      "components": ["Alert", "Form", "Button"],
+      "structure": "알림 + 로그인 폼 + 버튼",
+      "example": "로그인 페이지. 환영 알림, 이메일/비밀번호 폼"
+    },
+    {
+      "name": "FAQ 페이지",
+      "description": "자주 묻는 질문",
+      "components": ["Breadcrumb", "Accordion", "Pagination"],
+      "structure": "경로 표시 + FAQ 아코디언 + 페이지네이션",
+      "example": "FAQ 페이지. 경로 표시, 질문 답변 5개, 페이징"
+    },
+    {
+      "name": "쇼핑몰 메인",
+      "description": "이커머스 메인 페이지",
+      "components": ["Navbar", "Carousel", "Card", "Modal"],
+      "structure": "네비게이션 + 배너 슬라이더 + 상품 카드 + 상세보기 모달",
+      "example": "쇼핑몰. 네비, 배너 슬라이더, 베스트 상품 3개 카드"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Accordion items를 쉼표로 구분",
+      "correct": "파이프(|)로 구분하고 콜론(:)으로 제목/내용 분리",
+      "wrong": "items=\"질문1,답변1,질문2,답변2\"",
+      "right": "items=\"질문1:답변1|질문2:답변2\""
+    },
+    {
+      "mistake": "Progress value에 퍼센트 기호 포함",
+      "correct": "숫자만 입력 (0-100)",
+      "wrong": "value=\"75%\"",
+      "right": "value=75"
+    },
+    {
+      "mistake": "잘못된 variant 색상",
+      "correct": "8가지 지정된 색상만 사용",
+      "wrong": "variant=\"blue\"",
+      "right": "variant=\"primary\""
+    },
+    {
+      "mistake": "Modal, Accordion, Carousel에 id 누락",
+      "correct": "항상 고유한 id 지정",
+      "wrong": "ADD Modal TO Main WITH title=\"공지\"",
+      "right": "ADD Modal TO Main WITH title=\"공지\", id=\"notice\""
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "totalComponents": 20,
+    "categories": ["layout", "content", "input", "feedback", "navigation"],
+    "dslVersion": "1.0"
+  }
+}
+

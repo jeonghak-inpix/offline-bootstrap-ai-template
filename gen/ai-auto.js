@@ -13,20 +13,20 @@ async function autoGenerate(naturalLanguage, targetFile = 'public/index.html') {
   // 1. 시스템 프롬프트 로드
   const promptPath = path.resolve('scripts/prompt.txt');
   const systemPrompt = fs.readFileSync(promptPath, 'utf8');
-  
+
   // 2. Ollama API 호출
   console.log('🤖 AI가 DSL을 생성 중입니다...');
   console.log('💡 모델 로딩 및 추론 중 (10-30초 소요)...\n');
-  
+
   const fullPrompt = `${systemPrompt}\n\n사용자 요구사항:\n${naturalLanguage}\n\nDSL 출력:`;
-  
+
   // 진행 표시
   const spinner = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏'];
   let spinnerIdx = 0;
   const spinnerInterval = setInterval(() => {
     process.stdout.write(`\r${spinner[spinnerIdx++ % spinner.length]} 생성 중...`);
   }, 100);
-  
+
   const response = await fetch(OLLAMA_API, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -34,8 +34,8 @@ async function autoGenerate(naturalLanguage, targetFile = 'public/index.html') {
       model: MODEL,
       prompt: fullPrompt,
       stream: true,
-      options: { temperature: 0.2, top_p: 0.9 }
-    })
+      options: { temperature: 0.2, top_p: 0.9 },
+    }),
   });
 
   if (!response.ok) {
@@ -49,7 +49,7 @@ async function autoGenerate(naturalLanguage, targetFile = 'public/index.html') {
   for await (const chunk of response.body) {
     const text = new TextDecoder().decode(chunk);
     const lines = text.split('\n').filter(Boolean);
-    
+
     for (const line of lines) {
       try {
         const json = JSON.parse(line);
@@ -58,20 +58,22 @@ async function autoGenerate(naturalLanguage, targetFile = 'public/index.html') {
           clearInterval(spinnerInterval);
           process.stdout.write('\r✓ 생성 완료!     \n\n');
         }
-      } catch (e) {}
+      } catch (e) {
+        // Ignore abort errors
+      }
     }
   }
-  
+
   // 3. DSL 정리
   dsl = dsl.replace(/```[\w]*\n?/g, '').trim();
-  
+
   console.log('✅ DSL 생성 완료:\n');
   console.log(dsl);
   console.log('\n📝 HTML에 적용 중...\n');
-  
+
   // 4. HTML에 적용
   applyScript(dsl, path.resolve(targetFile));
-  
+
   console.log(`✅ ${targetFile}에 적용 완료!`);
   console.log('\n미리보기: python3 -m http.server 5173');
 }
@@ -96,11 +98,10 @@ if (args.length === 0) {
 const naturalLanguage = args[0];
 const targetFile = args[1] || 'public/index.html';
 
-autoGenerate(naturalLanguage, targetFile).catch(err => {
+autoGenerate(naturalLanguage, targetFile).catch((err) => {
   console.error('❌ 오류:', err.message);
   if (err.cause?.code === 'ECONNREFUSED') {
     console.error('   Ollama 서버를 실행해주세요: ollama serve');
   }
   process.exit(1);
 });
-

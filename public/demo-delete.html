@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Demo-delete - Bootstrap Template</title>
+    <!-- 오프라인 자산(직접 복사 필요) -->
+    <link rel="stylesheet" href="/public/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/vendor/bootstrap-icons/bootstrap-icons.css">
+    <style>
+      body { padding-bottom: 48px; }
+      .container { max-width: 1140px; }
+    </style>
+  </head>
+  <body>
+    <!-- SLOT:Navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary mb-4">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Delete Demo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+      aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0"><li class="nav-item"><a class="nav-link" href="#">홈</a></li><li class="nav-item"><a class="nav-link" href="#">테스트</a></li></ul>
+    </div>
+  </div>
+</nav>
+    <main class="container py-4">
+      <!-- SLOT:Hero -->
+<div class="p-5 mb-4 bg-light rounded-3">
+  <div class="container-fluid py-5">
+    <h1 class="display-5 fw-bold">삭제 기능 데모</h1>
+    <p class="col-md-8 fs-4">REMOVE와 CLEAR 테스트</p>
+  </div>
+</div>
+<!-- SLOT:Main -->
+<table class="table  ">
+  <thead><tr><th scope="col">ID</th><th scope="col">이름</th></tr></thead>
+  <tbody>
+        <tr><th scope="row">1000</th><td>홍길동</td><td>₩12,300</td><td><span class="badge text-bg-success">완료</span></td></tr>
+        <tr><th scope="row">1001</th><td>홍길동</td><td>₩12,300</td><td><span class="badge text-bg-success">완료</span></td></tr>
+        <tr><th scope="row">1002</th><td>홍길동</td><td>₩12,300</td><td><span class="badge text-bg-success">완료</span></td></tr></tbody>
+</table>
+
+
+<div class="alert alert-warning " role="alert">
+  
+  알림 2
+  
+</div>
+<div class="alert alert-success " role="alert">
+  
+  알림 1
+  
+</div>
+    </main>
+    <!-- SLOT:Footer -->
+
+    <script defer src="/public/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

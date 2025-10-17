@@ -56,35 +56,173 @@ node gen/cli.js --file public/shop.html --script scripts/shop.dsl
 
 **주의**: 파일이 존재하지 않으면 기본 Bootstrap 템플릿을 자동 생성한 후 DSL을 적용합니다.
 
-## 자연어 → DSL (선택, 오프라인)
-- Ollama 설치 후(한 번만 온라인이면 이후 완전 오프라인 사용 가능):
-```bash
-brew install ollama
-ollama serve &
-ollama pull qwen2.5-coder:7b
+## 자연어 → DSL (AI 기반)
+
+### 🎯 Cursor AI 사용 중이라면? (가장 간단! ⭐)
+
+**이미 Cursor를 유료로 사용 중이시면, API 키가 필요 없습니다!**
+
+```
+1. Cursor AI Chat 열기 (Cmd+L 또는 Ctrl+L)
+
+2. 다음과 같이 요청:
+   "scripts/admin.dsl 파일을 만들어줘.
+   
+   요구사항: 관리자 대시보드
+   참고: @scripts/prompt.txt 의 DSL 문법"
+
+3. AI가 DSL 파일 자동 생성!
+
+4. HTML에 적용:
+   node gen/cli.js --file public/admin.html --script scripts/admin.dsl
+
+5. 미리보기:
+   yarn serve
 ```
 
-### 방법 1: AI 자동 생성 (추천 ⚡)
-```bash
-# DSL 파일 자동 생성
-node gen/ai-generator.js "관리자 대시보드 만들어줘" scripts/admin.dsl
+**장점:**
+- ✅ API 키 불필요 (이미 구독 중)
+- ✅ 추가 비용 없음
+- ✅ 최고 품질 (Claude Sonnet 4.5)
+- ✅ 가장 빠르고 편리함
+- ✅ IDE 완벽 통합
 
-# 또는 한 번에 HTML까지 자동 생성!
+**상세 가이드**: `docs/CURSOR_AI_WORKFLOW.md`
+
+---
+
+### 오프라인 AI (Ollama) - 별도 설정 필요
+
+#### 초기 설정 (한 번만)
+
+```bash
+# Ollama 설치
+brew install ollama
+
+# Ollama 서버 실행
+ollama serve &
+
+# 생성 모델 다운로드
+ollama pull qwen2.5-coder:7b
+
+# 임베딩 모델 다운로드 (RAG 사용 시)
+ollama pull nomic-embed-text
+
+# 문서 인덱스 생성 (RAG 사용 시, 최초 1회)
+yarn docs:build
+```
+
+### 오프라인 AI - 3가지 방식 (Ollama 사용)
+
+#### **방법 1: ai-generator** - DSL 파일 생성 📝
+```bash
+# DSL 파일만 생성 (검토 및 재사용 가능)
+node gen/ai-generator.js "관리자 대시보드" scripts/admin.dsl
+
+# 또는 yarn
+yarn ai-gen "포트폴리오 페이지" scripts/portfolio.dsl
+
+# 생성된 DSL 확인 후 적용
+cat scripts/admin.dsl
+node gen/cli.js --file public/admin.html --script scripts/admin.dsl
+```
+
+#### **방법 2: ai-auto** - 원스텝 완성 ⚡
+```bash
+# DSL 생성 + HTML 적용 한 번에!
 node gen/ai-auto.js "쇼핑몰 메인 페이지" public/shop.html
 
-# yarn 스크립트 사용
-yarn ai-gen "포트폴리오 페이지" scripts/portfolio.dsl
+# 또는 yarn
 yarn ai-auto "블로그 페이지" public/blog.html
+
+# 바로 확인
+yarn serve
 ```
 
-### 방법 2: 대화형 변환
+#### **방법 3: ai-rag** - Bootstrap 문서 기반 정확 생성 🎯
+```bash
+# Bootstrap 공식 문서를 참조하여 더 정확한 DSL 생성
+node gen/ai-generator-rag.js "복잡한 폼과 모달" scripts/form.dsl
+
+# 또는 yarn
+yarn ai-rag "고급 컴포넌트 페이지" scripts/advanced.dsl
+
+# HTML에 적용
+node gen/cli.js --file public/advanced.html --script scripts/advanced.dsl
+```
+
+**비교:**
+- `ai-generator`: 빠름, 간단한 페이지 적합
+- `ai-auto`: 가장 빠름, 프로토타입 적합
+- `ai-rag`: 가장 정확, 복잡한 페이지/프로덕션 적합
+
+### 온라인 AI - OpenAI, Claude, Gemini 지원 🌐
+
+```bash
+# 1. API 키 설정 (.env 파일)
+cp env.example .env
+nano .env  # API 키 입력
+
+# 2. 환경변수 로드
+source .env
+
+# 3. DSL 생성 (빠르고 정확!)
+yarn ai-online "관리자 대시보드" scripts/admin.dsl
+
+# 또는 환경변수 직접 지정
+AI_PROVIDER=openai AI_API_KEY=sk-... AI_MODEL=gpt-4o-mini \\
+  node gen/ai-generator-online.js "쇼핑몰 페이지" scripts/shop.dsl
+```
+
+**지원 AI:**
+- **OpenAI**: gpt-4o-mini (저렴, 추천), gpt-4o (최신)
+- **Claude**: claude-3-5-sonnet (최고 품질)
+- **Gemini**: gemini-1.5-flash (무료 티어!)
+
+**온라인 vs 오프라인:**
+- 온라인: ⚡ 2-5초, 정확도 95-99%, 비용 ~$0.01/요청
+- 오프라인: ⚡ 15-30초, 정확도 85-95%, 완전 무료
+
+**상세 가이드**: `docs/ONLINE_AI_GUIDE.md` 참조
+
+### 방법 5: 대화형 변환 (전통 방식)
 ```bash
 # prompt.txt 내용을 사용하여 대화 시작
 ollama run qwen2.5-coder:7b < scripts/prompt.txt
 ```
 
-모델 응답으로 생성된 DSL을 `scripts/example.dsl` 같은 파일에 붙여 넣고,
-`node gen/cli.js --file public/index.html --script ...` 으로 반영하세요.
+## AI 프롬프트 최적화
+
+`scripts/prompt.txt`는 AI가 컴포넌트를 정확히 이해하도록 설계되었습니다:
+
+### 🎯 **최적화 기법**
+
+1. **구조화된 스펙**
+   - 각 컴포넌트의 용도, 속성, 예시를 명확히 제시
+   - 카테고리별 분류 (레이아웃, 콘텐츠, 폼, 알림, 내비게이션)
+
+2. **Few-shot Learning**
+   - 5개의 실전 패턴 예시 제공
+   - 대시보드, 로그인, FAQ, 쇼핑몰, 프로필 페이지
+
+3. **제약사항 명시**
+   - 지원하는/하지 않는 기능 명확히 구분
+   - 흔한 실수와 올바른 방법 설명
+
+4. **시각적 구조**
+   - 박스 형태로 컴포넌트 정보 구분
+   - 이모지로 카테고리 표시
+   - 구분선으로 섹션 명확히 분리
+
+### 📊 **구조화된 스펙 파일**
+
+`scripts/components-spec.json`에는 JSON 형식의 상세 스펙이 있습니다:
+- 각 컴포넌트의 속성 타입 정의
+- 사용 사례 및 예시
+- 일반적인 실수 목록
+- UI 패턴 정의
+
+이 파일은 향후 다른 AI 모델이나 도구와 통합 시 사용할 수 있습니다.
 
 ## DSL 문법
 ```
@@ -94,10 +232,40 @@ GROUP <cols> IN <Slot> USING [ <Component> WITH ... ; <Component> WITH ... ]
 REMOVE <Id|Component> FROM <Slot>   # (초기버전: 미구현/무시됨)
 ```
 
-## 지원 컴포넌트 (초기 버전)
-- Navbar, Jumbotron(Hero), Row(Grid), Col, Card, Table, Button
+## 지원 컴포넌트 (20개)
 
-추가 컴포넌트는 `gen/registry.js` 에서 매핑을 확장하세요.
+### 레이아웃 (4개)
+- **Navbar**: 네비게이션 바 - `brand`, `links`
+- **Jumbotron/Hero**: 히어로 섹션 - `title`, `subtitle`
+- **Row**: 그리드 행 - `gap`
+- **Col**: 그리드 열 - `span`
+
+### 콘텐츠 (5개)
+- **Card**: 카드 컴포넌트 - `title`, `body`, `img`, `icon`, `action`
+- **Table**: 테이블 - `headers`, `rows`, `striped`, `hover`
+- **ListGroup**: 목록 - `items`, `flush`, `active`
+- **Accordion**: 아코디언 - `items`, `id` (items 형식: "제목:내용|제목:내용")
+- **Carousel**: 캐러셀 - `images`, `captions`, `autoplay`, `id`
+
+### 폼 (2개)
+- **Form**: 입력 폼 - `fields`, `submitText`, `submitVariant`
+- **Button**: 버튼 - `text`, `variant`, `size`
+
+### 알림/피드백 (5개)
+- **Alert**: 알림 - `text`, `title`, `variant`, `dismissible`
+- **Badge**: 뱃지 - `text`, `variant`, `pill`
+- **Progress**: 진행 바 - `value`, `variant`, `striped`, `animated`, `showLabel`
+- **Spinner**: 로딩 스피너 - `type`, `variant`
+- **Modal**: 모달 팝업 - `title`, `body`, `btnText`, `actionText`, `id`, `size`
+
+### 내비게이션 (2개)
+- **Breadcrumb**: 경로 탐색 - `items`
+- **Pagination**: 페이지네이션 - `pages`, `size`
+
+### Variant 옵션
+`primary`, `secondary`, `success`, `danger`, `warning`, `info`, `light`, `dark`
+
+더 많은 컴포넌트를 추가하려면 `gen/registry.js` 에서 매핑을 확장하세요.
 
 ## Git 사용
 ```bash

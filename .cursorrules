@@ -1,0 +1,85 @@
+# Cursor AI Rules for Bootstrap DSL Generator
+
+## 프로젝트 개요
+이 프로젝트는 자연어로 Bootstrap HTML 페이지를 생성하는 DSL 시스템입니다.
+
+## DSL 생성 시 규칙
+
+### 1. 항상 참조할 파일
+- `scripts/prompt.txt` - 전체 DSL 문법과 컴포넌트 스펙
+- `scripts/example.dsl` - 예시 DSL
+- `gen/registry.js` - 사용 가능한 컴포넌트 목록
+
+### 2. DSL 파일 생성 시
+- scripts/ 폴더에 .dsl 확장자로 저장
+- 파일 상단에 주석으로 요구사항 기록
+- scripts/prompt.txt의 문법을 정확히 따를 것
+
+### 3. 컴포넌트 선택 기준
+- Navbar: 상단 네비게이션
+- Jumbotron/Hero: 큰 타이틀 영역
+- Card: 제품, KPI, 서비스 소개
+- Table: 데이터 목록
+- Form: 입력 폼
+- Alert: 알림 메시지
+- Modal: 팝업
+- Accordion: FAQ, 접이식 메뉴
+- Progress: 로딩, 진행률
+- 등 (총 20개 - scripts/prompt.txt 참조)
+
+### 4. 슬롯 사용
+- Navbar: 네비게이션용
+- Hero: 히어로 섹션용
+- Main: 메인 콘텐츠 (대부분)
+- Footer: 푸터용
+
+### 5. 자주 사용하는 패턴
+- 대시보드: Navbar + Hero + GROUP 2 (KPI 카드들) + Table
+- 로그인: Alert + Form + Progress
+- FAQ: Breadcrumb + Accordion + Pagination
+- 쇼핑몰: Navbar + Carousel + GROUP 3 (상품 카드들)
+
+### 6. 속성 규칙
+- variant: primary, secondary, success, danger, warning, info, light, dark 만 사용
+- boolean: true/false (따옴표 없이)
+- 리스트: 쉼표(,) 구분 (단, Accordion items는 파이프|와 콜론: 사용)
+- Modal, Accordion, Carousel: 반드시 id 속성 포함
+
+## DSL 적용 방법
+
+생성한 DSL을 HTML에 적용하려면:
+```bash
+node gen/cli.js --file public/파일명.html --script scripts/생성한파일.dsl
+```
+
+파일이 없으면 자동으로 기본 Bootstrap 템플릿이 생성됩니다.
+
+## 사용자 요청 처리
+
+사용자가 "페이지 만들어줘"라고 하면:
+1. 요구사항을 명확히 파악
+2. scripts/prompt.txt의 컴포넌트 스펙 참조
+3. 적절한 DSL 생성
+4. scripts/ 폴더에 .dsl 파일로 저장
+5. 적용 명령어 안내
+
+## 예시
+
+사용자: "관리자 대시보드 만들어줘"
+
+Cursor AI 응답:
+1. scripts/admin.dsl 파일 생성
+2. 내용:
+   - ADD Navbar TO Navbar WITH brand="Admin", links="대시보드,사용자,설정"
+   - REPLACE Hero WITH Jumbotron(title="대시보드", subtitle="실시간 통계")
+   - GROUP 2 IN Main USING [Card WITH...; Card WITH...]
+   - ADD Table TO Main WITH headers="...", rows=10
+3. 적용 방법 안내:
+   node gen/cli.js --file public/admin.html --script scripts/admin.dsl
+
+## 주의사항
+- DSL 문법을 정확히 지킬 것
+- scripts/prompt.txt의 예시를 참고할 것
+- 지원하지 않는 컴포넌트 사용 금지
+- 모든 속성은 gen/registry.js에 정의된 것만 사용
+

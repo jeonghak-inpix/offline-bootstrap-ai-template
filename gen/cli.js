@@ -20,5 +20,5 @@ function parseArgs() {
 
 const { file, script } = parseArgs();
 const scriptText = fs.readFileSync(path.resolve(script), 'utf8');
-const out = applyScript(scriptText, path.resolve(file));
+applyScript(scriptText, path.resolve(file));
 console.log('✓ Applied DSL to', file);
