@@ -1,0 +1,19 @@
+# 의존성
+node_modules/
+
+# DSL 파일
+*.dsl
+scripts/*.dsl
+
+# 빌드 결과물
+dist/
+build/
+
+# 설정 파일
+.prettierrc.js
+.eslintrc.js
+
+# 문서
+docs/
+
+

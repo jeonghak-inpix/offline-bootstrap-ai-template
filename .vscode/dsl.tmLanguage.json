@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Bootstrap DSL",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.number-sign.dsl",
+          "match": "#.*$"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.dsl",
+          "match": "\\b(ADD|REPLACE|GROUP|REMOVE|CLEAR|TO|FROM|WITH|AS|BEFORE|AFTER|INSIDE|IN|USING)\\b"
+        },
+        {
+          "name": "entity.name.type.dsl",
+          "match": "\\b(Navbar|Jumbotron|Hero|Card|Table|Button|Alert|Badge|Breadcrumb|Accordion|ListGroup|Progress|Spinner|Form|Pagination|Modal|Carousel|Toast)\\b"
+        },
+        {
+          "name": "variable.other.dsl",
+          "match": "\\b(Main|Hero|Navbar|Footer)\\b"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.dsl",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.dsl",
+          "match": "\\\\."
+        }
+      ]
+    },
+    "numbers": {
+      "name": "constant.numeric.dsl",
+      "match": "\\b\\d+\\b"
+    }
+  },
+  "scopeName": "source.dsl"
+}
+

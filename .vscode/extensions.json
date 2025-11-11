@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    // 필수 확장 프로그램
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+
+    // Bootstrap IntelliSense
+    "thekalinga.bootstrap5-vscode",
+    "hossaini.bootstrap-v5-snippets",
+
+    // HTML/CSS IntelliSense
+    "zignd.html-css-class-completion",
+    "pranaygp.vscode-css-peek",
+
+    // 유용한 도구
+    "christian-kohler.path-intellisense",
+    "formulahendry.auto-rename-tag"
+  ]
+}
+

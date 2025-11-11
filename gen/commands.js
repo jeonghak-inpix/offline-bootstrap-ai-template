@@ -1,7 +1,7 @@
 // DSL Parser (multiline GROUP supported)
 // Supported:
 // REPLACE <Slot> WITH <Component>(k=v,...)
-// ADD <Component> TO <Slot> [AS <Id>] [BEFORE|AFTER <Target>] WITH k=v, ...
+// ADD <Component> TO <Slot> [AS <Id>] [BEFORE|AFTER|INSIDE <Target>] WITH k=v, ...
 // GROUP <cols> IN <Slot> USING [ <Component> WITH ... ; <Component> WITH ... ]
 // REMOVE <Component|Id> FROM <Slot>
 // CLEAR <Slot>
@@ -27,16 +27,20 @@ export function parse(script) {
       continue;
     }
 
-    // ADD <Comp> TO <Slot> [AS <Id>] [BEFORE|AFTER <Target>] WITH ...
-    if ((m = l.match(/^ADD\s+(\w+)\s+TO\s+(\w+)(?:\s+AS\s+(\w+))?(?:\s+(BEFORE|AFTER)\s+(\w+))?(?:\s+WITH\s+(.*))?$/i))) {
-      cmds.push({ 
-        t: 'ADD', 
-        component: m[1], 
-        slot: m[2], 
-        id: m[3], 
-        position: m[4]?.toUpperCase(),  // BEFORE or AFTER
-        target: m[5],  // 기준 컴포넌트/ID
-        props: kvToObj(m[6] || '') 
+    // ADD <Comp> TO <Slot> [AS <Id>] [BEFORE|AFTER|INSIDE <Target>] WITH ...
+    if (
+      (m = l.match(
+        /^ADD\s+(\w+)\s+TO\s+(\w+)(?:\s+AS\s+(\w+))?(?:\s+(BEFORE|AFTER|INSIDE)\s+(\w+))?(?:\s+WITH\s+(.*))?$/i
+      ))
+    ) {
+      cmds.push({
+        t: 'ADD',
+        component: m[1],
+        slot: m[2],
+        id: m[3],
+        position: m[4]?.toUpperCase(), // BEFORE, AFTER, or INSIDE
+        target: m[5], // 기준 컴포넌트/ID
+        props: kvToObj(m[6] || ''),
       });
       continue;
     }
@@ -60,7 +64,10 @@ export function parse(script) {
       while (i + 1 < lines.length) {
         const next = lines[++i].trim();
         // 닫힘 대괄호만 있는 줄이면 종료
-        if (/^\]$/.test(next)) { closed = true; break; }
+        if (/^\]$/.test(next)) {
+          closed = true;
+          break;
+        }
         bodyLines.push(next);
         // 혹시 같은 줄 끝에 ] 가 붙은 경우도 허용
         if (/\]\s*$/.test(next)) {
@@ -101,11 +108,12 @@ function parseGroupItems(body) {
   let current = '';
   let inQuote = false;
   let quoteChar = '';
-  
+
   for (let i = 0; i < body.length; i++) {
     const char = body[i];
-    
-    if ((char === '"' || char === '\'') && (i === 0 || body[i-1] !== '\\')) {
+
+    // eslint-disable-next-line quotes
+    if ((char === '"' || char === "'") && (i === 0 || body[i - 1] !== '\\')) {
       if (!inQuote) {
         inQuote = true;
         quoteChar = char;
@@ -121,28 +129,34 @@ function parseGroupItems(body) {
     }
   }
   if (current.trim()) parts.push(current.trim());
-  
+
   return parts.map((s) => {
-    const mm = s.match(/^(\w+)\s+WITH\s+(.*)$/i);
+    // AS 지원: "Card AS id1 WITH ..." 또는 "Card WITH ..." 또는 "Card AS id1"
+    const mm = s.match(/^(\w+)(?:\s+AS\s+(\w+))?(?:\s+WITH\s+(.*))?$/i);
     if (!mm) throw new Error('Invalid GROUP item: ' + s);
-    return { component: mm[1], props: kvToObj(mm[2]) };
+    return {
+      component: mm[1],
+      id: mm[2], // AS로 지정된 ID
+      props: kvToObj(mm[3] || ''),
+    };
   });
 }
 
 function kvToObj(s) {
   if (!s?.trim()) return {};
   const obj = {};
-  
+
   // 따옴표 안의 쉼표를 고려한 스마트 분할
   const parts = [];
   let current = '';
   let inQuote = false;
   let quoteChar = '';
-  
+
   for (let i = 0; i < s.length; i++) {
     const char = s[i];
-    
-    if ((char === '"' || char === '\'') && (i === 0 || s[i-1] !== '\\')) {
+
+    // eslint-disable-next-line quotes
+    if ((char === '"' || char === "'") && (i === 0 || s[i - 1] !== '\\')) {
       if (!inQuote) {
         inQuote = true;
         quoteChar = char;
@@ -158,7 +172,7 @@ function kvToObj(s) {
     }
   }
   if (current.trim()) parts.push(current.trim());
-  
+
   // 각 part를 key=value로 파싱
   for (const part of parts) {
     const eqIdx = part.indexOf('=');
@@ -167,17 +181,20 @@ function kvToObj(s) {
       obj[part.trim()] = true;
       continue;
     }
-    
+
     const k = part.substring(0, eqIdx).trim();
     const raw = part.substring(eqIdx + 1).trim();
-    
+
     if (!k) continue;
-    if (raw == null || raw === '') { obj[k] = true; continue; }
+    if (raw == null || raw === '') {
+      obj[k] = true;
+      continue;
+    }
     if (/^\d+$/.test(raw)) obj[k] = +raw;
     else if (/^(true|false)$/i.test(raw)) obj[k] = raw.toLowerCase() === 'true';
     else if (/^".*"$/.test(raw) || /^'.*'$/.test(raw)) obj[k] = raw.slice(1, -1);
     else obj[k] = raw;
   }
-  
+
   return obj;
 }

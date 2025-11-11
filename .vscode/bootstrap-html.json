@@ -1,0 +1,4912 @@
+{
+  "version": 1.1,
+  "tags": [],
+  "globalAttributes": [
+    {
+      "name": "class",
+      "description": "Bootstrap 5.3 클래스 (자동 추출됨)",
+      "values": [
+        {
+          "name": "m-0",
+          "description": "Margin: m-0"
+        },
+        {
+          "name": "m-1",
+          "description": "Margin: m-1"
+        },
+        {
+          "name": "m-2",
+          "description": "Margin: m-2"
+        },
+        {
+          "name": "m-3",
+          "description": "Margin: m-3"
+        },
+        {
+          "name": "m-4",
+          "description": "Margin: m-4"
+        },
+        {
+          "name": "m-5",
+          "description": "Margin: m-5"
+        },
+        {
+          "name": "m-auto",
+          "description": "Margin: m-auto"
+        },
+        {
+          "name": "mb-0",
+          "description": "Margin Bottom: mb-0"
+        },
+        {
+          "name": "mb-1",
+          "description": "Margin Bottom: mb-1"
+        },
+        {
+          "name": "mb-2",
+          "description": "Margin Bottom: mb-2"
+        },
+        {
+          "name": "mb-3",
+          "description": "Margin Bottom: mb-3"
+        },
+        {
+          "name": "mb-4",
+          "description": "Margin Bottom: mb-4"
+        },
+        {
+          "name": "mb-5",
+          "description": "Margin Bottom: mb-5"
+        },
+        {
+          "name": "mb-auto",
+          "description": "Margin Bottom: mb-auto"
+        },
+        {
+          "name": "mt-0",
+          "description": "Margin Top: mt-0"
+        },
+        {
+          "name": "mt-1",
+          "description": "Margin Top: mt-1"
+        },
+        {
+          "name": "mt-2",
+          "description": "Margin Top: mt-2"
+        },
+        {
+          "name": "mt-3",
+          "description": "Margin Top: mt-3"
+        },
+        {
+          "name": "mt-4",
+          "description": "Margin Top: mt-4"
+        },
+        {
+          "name": "mt-5",
+          "description": "Margin Top: mt-5"
+        },
+        {
+          "name": "mt-auto",
+          "description": "Margin Top: mt-auto"
+        },
+        {
+          "name": "mx-0",
+          "description": "Margin Horizontal: mx-0"
+        },
+        {
+          "name": "mx-1",
+          "description": "Margin Horizontal: mx-1"
+        },
+        {
+          "name": "mx-2",
+          "description": "Margin Horizontal: mx-2"
+        },
+        {
+          "name": "mx-3",
+          "description": "Margin Horizontal: mx-3"
+        },
+        {
+          "name": "mx-4",
+          "description": "Margin Horizontal: mx-4"
+        },
+        {
+          "name": "mx-5",
+          "description": "Margin Horizontal: mx-5"
+        },
+        {
+          "name": "mx-auto",
+          "description": "Margin Horizontal: mx-auto"
+        },
+        {
+          "name": "my-0",
+          "description": "Margin Vertical: my-0"
+        },
+        {
+          "name": "my-1",
+          "description": "Margin Vertical: my-1"
+        },
+        {
+          "name": "my-2",
+          "description": "Margin Vertical: my-2"
+        },
+        {
+          "name": "my-3",
+          "description": "Margin Vertical: my-3"
+        },
+        {
+          "name": "my-4",
+          "description": "Margin Vertical: my-4"
+        },
+        {
+          "name": "my-5",
+          "description": "Margin Vertical: my-5"
+        },
+        {
+          "name": "my-auto",
+          "description": "Margin Vertical: my-auto"
+        },
+        {
+          "name": "p-0",
+          "description": "Padding: p-0"
+        },
+        {
+          "name": "p-1",
+          "description": "Padding: p-1"
+        },
+        {
+          "name": "p-2",
+          "description": "Padding: p-2"
+        },
+        {
+          "name": "p-3",
+          "description": "Padding: p-3"
+        },
+        {
+          "name": "p-4",
+          "description": "Padding: p-4"
+        },
+        {
+          "name": "p-5",
+          "description": "Padding: p-5"
+        },
+        {
+          "name": "pb-0",
+          "description": "Padding Bottom: pb-0"
+        },
+        {
+          "name": "pb-1",
+          "description": "Padding Bottom: pb-1"
+        },
+        {
+          "name": "pb-2",
+          "description": "Padding Bottom: pb-2"
+        },
+        {
+          "name": "pb-3",
+          "description": "Padding Bottom: pb-3"
+        },
+        {
+          "name": "pb-4",
+          "description": "Padding Bottom: pb-4"
+        },
+        {
+          "name": "pb-5",
+          "description": "Padding Bottom: pb-5"
+        },
+        {
+          "name": "pt-0",
+          "description": "Padding Top: pt-0"
+        },
+        {
+          "name": "pt-1",
+          "description": "Padding Top: pt-1"
+        },
+        {
+          "name": "pt-2",
+          "description": "Padding Top: pt-2"
+        },
+        {
+          "name": "pt-3",
+          "description": "Padding Top: pt-3"
+        },
+        {
+          "name": "pt-4",
+          "description": "Padding Top: pt-4"
+        },
+        {
+          "name": "pt-5",
+          "description": "Padding Top: pt-5"
+        },
+        {
+          "name": "px-0",
+          "description": "Padding Horizontal: px-0"
+        },
+        {
+          "name": "px-1",
+          "description": "Padding Horizontal: px-1"
+        },
+        {
+          "name": "px-2",
+          "description": "Padding Horizontal: px-2"
+        },
+        {
+          "name": "px-3",
+          "description": "Padding Horizontal: px-3"
+        },
+        {
+          "name": "px-4",
+          "description": "Padding Horizontal: px-4"
+        },
+        {
+          "name": "px-5",
+          "description": "Padding Horizontal: px-5"
+        },
+        {
+          "name": "py-0",
+          "description": "Padding Vertical: py-0"
+        },
+        {
+          "name": "py-1",
+          "description": "Padding Vertical: py-1"
+        },
+        {
+          "name": "py-2",
+          "description": "Padding Vertical: py-2"
+        },
+        {
+          "name": "py-3",
+          "description": "Padding Vertical: py-3"
+        },
+        {
+          "name": "py-4",
+          "description": "Padding Vertical: py-4"
+        },
+        {
+          "name": "py-5",
+          "description": "Padding Vertical: py-5"
+        },
+        {
+          "name": "align-content-around",
+          "description": "Align Items: align-content-around"
+        },
+        {
+          "name": "align-content-between",
+          "description": "Align Items: align-content-between"
+        },
+        {
+          "name": "align-content-center",
+          "description": "Align Items: align-content-center"
+        },
+        {
+          "name": "align-content-end",
+          "description": "Align Items: align-content-end"
+        },
+        {
+          "name": "align-content-lg-around",
+          "description": "Align Items: align-content-lg-around"
+        },
+        {
+          "name": "align-content-lg-between",
+          "description": "Align Items: align-content-lg-between"
+        },
+        {
+          "name": "align-content-lg-center",
+          "description": "Align Items: align-content-lg-center"
+        },
+        {
+          "name": "align-content-lg-end",
+          "description": "Align Items: align-content-lg-end"
+        },
+        {
+          "name": "align-content-lg-start",
+          "description": "Align Items: align-content-lg-start"
+        },
+        {
+          "name": "align-content-lg-stretch",
+          "description": "Align Items: align-content-lg-stretch"
+        },
+        {
+          "name": "align-content-md-around",
+          "description": "Align Items: align-content-md-around"
+        },
+        {
+          "name": "align-content-md-between",
+          "description": "Align Items: align-content-md-between"
+        },
+        {
+          "name": "align-content-md-center",
+          "description": "Align Items: align-content-md-center"
+        },
+        {
+          "name": "align-content-md-end",
+          "description": "Align Items: align-content-md-end"
+        },
+        {
+          "name": "align-content-md-start",
+          "description": "Align Items: align-content-md-start"
+        },
+        {
+          "name": "align-content-md-stretch",
+          "description": "Align Items: align-content-md-stretch"
+        },
+        {
+          "name": "align-content-sm-around",
+          "description": "Align Items: align-content-sm-around"
+        },
+        {
+          "name": "align-content-sm-between",
+          "description": "Align Items: align-content-sm-between"
+        },
+        {
+          "name": "align-content-sm-center",
+          "description": "Align Items: align-content-sm-center"
+        },
+        {
+          "name": "align-content-sm-end",
+          "description": "Align Items: align-content-sm-end"
+        },
+        {
+          "name": "align-content-sm-start",
+          "description": "Align Items: align-content-sm-start"
+        },
+        {
+          "name": "align-content-sm-stretch",
+          "description": "Align Items: align-content-sm-stretch"
+        },
+        {
+          "name": "align-content-start",
+          "description": "Align Items: align-content-start"
+        },
+        {
+          "name": "align-content-stretch",
+          "description": "Align Items: align-content-stretch"
+        },
+        {
+          "name": "align-content-xl-around",
+          "description": "Align Items: align-content-xl-around"
+        },
+        {
+          "name": "align-content-xl-between",
+          "description": "Align Items: align-content-xl-between"
+        },
+        {
+          "name": "align-content-xl-center",
+          "description": "Align Items: align-content-xl-center"
+        },
+        {
+          "name": "align-content-xl-end",
+          "description": "Align Items: align-content-xl-end"
+        },
+        {
+          "name": "align-content-xl-start",
+          "description": "Align Items: align-content-xl-start"
+        },
+        {
+          "name": "align-content-xl-stretch",
+          "description": "Align Items: align-content-xl-stretch"
+        },
+        {
+          "name": "align-content-xxl-around",
+          "description": "Align Items: align-content-xxl-around"
+        },
+        {
+          "name": "align-content-xxl-between",
+          "description": "Align Items: align-content-xxl-between"
+        },
+        {
+          "name": "align-content-xxl-center",
+          "description": "Align Items: align-content-xxl-center"
+        },
+        {
+          "name": "align-content-xxl-end",
+          "description": "Align Items: align-content-xxl-end"
+        },
+        {
+          "name": "align-content-xxl-start",
+          "description": "Align Items: align-content-xxl-start"
+        },
+        {
+          "name": "align-content-xxl-stretch",
+          "description": "Align Items: align-content-xxl-stretch"
+        },
+        {
+          "name": "align-items-baseline",
+          "description": "Align Items: align-items-baseline"
+        },
+        {
+          "name": "align-items-center",
+          "description": "Align Items: align-items-center"
+        },
+        {
+          "name": "align-items-end",
+          "description": "Align Items: align-items-end"
+        },
+        {
+          "name": "align-items-lg-baseline",
+          "description": "Align Items: align-items-lg-baseline"
+        },
+        {
+          "name": "align-items-lg-center",
+          "description": "Align Items: align-items-lg-center"
+        },
+        {
+          "name": "align-items-lg-end",
+          "description": "Align Items: align-items-lg-end"
+        },
+        {
+          "name": "align-items-lg-start",
+          "description": "Align Items: align-items-lg-start"
+        },
+        {
+          "name": "align-items-lg-stretch",
+          "description": "Align Items: align-items-lg-stretch"
+        },
+        {
+          "name": "align-items-md-baseline",
+          "description": "Align Items: align-items-md-baseline"
+        },
+        {
+          "name": "align-items-md-center",
+          "description": "Align Items: align-items-md-center"
+        },
+        {
+          "name": "align-items-md-end",
+          "description": "Align Items: align-items-md-end"
+        },
+        {
+          "name": "align-items-md-start",
+          "description": "Align Items: align-items-md-start"
+        },
+        {
+          "name": "align-items-md-stretch",
+          "description": "Align Items: align-items-md-stretch"
+        },
+        {
+          "name": "align-items-sm-baseline",
+          "description": "Align Items: align-items-sm-baseline"
+        },
+        {
+          "name": "align-items-sm-center",
+          "description": "Align Items: align-items-sm-center"
+        },
+        {
+          "name": "align-items-sm-end",
+          "description": "Align Items: align-items-sm-end"
+        },
+        {
+          "name": "align-items-sm-start",
+          "description": "Align Items: align-items-sm-start"
+        },
+        {
+          "name": "align-items-sm-stretch",
+          "description": "Align Items: align-items-sm-stretch"
+        },
+        {
+          "name": "align-items-start",
+          "description": "Align Items: align-items-start"
+        },
+        {
+          "name": "align-items-stretch",
+          "description": "Align Items: align-items-stretch"
+        },
+        {
+          "name": "align-items-xl-baseline",
+          "description": "Align Items: align-items-xl-baseline"
+        },
+        {
+          "name": "align-items-xl-center",
+          "description": "Align Items: align-items-xl-center"
+        },
+        {
+          "name": "align-items-xl-end",
+          "description": "Align Items: align-items-xl-end"
+        },
+        {
+          "name": "align-items-xl-start",
+          "description": "Align Items: align-items-xl-start"
+        },
+        {
+          "name": "align-items-xl-stretch",
+          "description": "Align Items: align-items-xl-stretch"
+        },
+        {
+          "name": "align-items-xxl-baseline",
+          "description": "Align Items: align-items-xxl-baseline"
+        },
+        {
+          "name": "align-items-xxl-center",
+          "description": "Align Items: align-items-xxl-center"
+        },
+        {
+          "name": "align-items-xxl-end",
+          "description": "Align Items: align-items-xxl-end"
+        },
+        {
+          "name": "align-items-xxl-start",
+          "description": "Align Items: align-items-xxl-start"
+        },
+        {
+          "name": "align-items-xxl-stretch",
+          "description": "Align Items: align-items-xxl-stretch"
+        },
+        {
+          "name": "align-self-auto",
+          "description": "Align Items: align-self-auto"
+        },
+        {
+          "name": "align-self-baseline",
+          "description": "Align Items: align-self-baseline"
+        },
+        {
+          "name": "align-self-center",
+          "description": "Align Items: align-self-center"
+        },
+        {
+          "name": "align-self-end",
+          "description": "Align Items: align-self-end"
+        },
+        {
+          "name": "align-self-lg-auto",
+          "description": "Align Items: align-self-lg-auto"
+        },
+        {
+          "name": "align-self-lg-baseline",
+          "description": "Align Items: align-self-lg-baseline"
+        },
+        {
+          "name": "align-self-lg-center",
+          "description": "Align Items: align-self-lg-center"
+        },
+        {
+          "name": "align-self-lg-end",
+          "description": "Align Items: align-self-lg-end"
+        },
+        {
+          "name": "align-self-lg-start",
+          "description": "Align Items: align-self-lg-start"
+        },
+        {
+          "name": "align-self-lg-stretch",
+          "description": "Align Items: align-self-lg-stretch"
+        },
+        {
+          "name": "align-self-md-auto",
+          "description": "Align Items: align-self-md-auto"
+        },
+        {
+          "name": "align-self-md-baseline",
+          "description": "Align Items: align-self-md-baseline"
+        },
+        {
+          "name": "align-self-md-center",
+          "description": "Align Items: align-self-md-center"
+        },
+        {
+          "name": "align-self-md-end",
+          "description": "Align Items: align-self-md-end"
+        },
+        {
+          "name": "align-self-md-start",
+          "description": "Align Items: align-self-md-start"
+        },
+        {
+          "name": "align-self-md-stretch",
+          "description": "Align Items: align-self-md-stretch"
+        },
+        {
+          "name": "align-self-sm-auto",
+          "description": "Align Items: align-self-sm-auto"
+        },
+        {
+          "name": "align-self-sm-baseline",
+          "description": "Align Items: align-self-sm-baseline"
+        },
+        {
+          "name": "align-self-sm-center",
+          "description": "Align Items: align-self-sm-center"
+        },
+        {
+          "name": "align-self-sm-end",
+          "description": "Align Items: align-self-sm-end"
+        },
+        {
+          "name": "align-self-sm-start",
+          "description": "Align Items: align-self-sm-start"
+        },
+        {
+          "name": "align-self-sm-stretch",
+          "description": "Align Items: align-self-sm-stretch"
+        },
+        {
+          "name": "align-self-start",
+          "description": "Align Items: align-self-start"
+        },
+        {
+          "name": "align-self-stretch",
+          "description": "Align Items: align-self-stretch"
+        },
+        {
+          "name": "align-self-xl-auto",
+          "description": "Align Items: align-self-xl-auto"
+        },
+        {
+          "name": "align-self-xl-baseline",
+          "description": "Align Items: align-self-xl-baseline"
+        },
+        {
+          "name": "align-self-xl-center",
+          "description": "Align Items: align-self-xl-center"
+        },
+        {
+          "name": "align-self-xl-end",
+          "description": "Align Items: align-self-xl-end"
+        },
+        {
+          "name": "align-self-xl-start",
+          "description": "Align Items: align-self-xl-start"
+        },
+        {
+          "name": "align-self-xl-stretch",
+          "description": "Align Items: align-self-xl-stretch"
+        },
+        {
+          "name": "align-self-xxl-auto",
+          "description": "Align Items: align-self-xxl-auto"
+        },
+        {
+          "name": "align-self-xxl-baseline",
+          "description": "Align Items: align-self-xxl-baseline"
+        },
+        {
+          "name": "align-self-xxl-center",
+          "description": "Align Items: align-self-xxl-center"
+        },
+        {
+          "name": "align-self-xxl-end",
+          "description": "Align Items: align-self-xxl-end"
+        },
+        {
+          "name": "align-self-xxl-start",
+          "description": "Align Items: align-self-xxl-start"
+        },
+        {
+          "name": "align-self-xxl-stretch",
+          "description": "Align Items: align-self-xxl-stretch"
+        },
+        {
+          "name": "col",
+          "description": "Grid Column: col"
+        },
+        {
+          "name": "col-1",
+          "description": "Grid Column: col-1"
+        },
+        {
+          "name": "col-10",
+          "description": "Grid Column: col-10"
+        },
+        {
+          "name": "col-11",
+          "description": "Grid Column: col-11"
+        },
+        {
+          "name": "col-12",
+          "description": "Grid Column: col-12"
+        },
+        {
+          "name": "col-2",
+          "description": "Grid Column: col-2"
+        },
+        {
+          "name": "col-3",
+          "description": "Grid Column: col-3"
+        },
+        {
+          "name": "col-4",
+          "description": "Grid Column: col-4"
+        },
+        {
+          "name": "col-5",
+          "description": "Grid Column: col-5"
+        },
+        {
+          "name": "col-6",
+          "description": "Grid Column: col-6"
+        },
+        {
+          "name": "col-7",
+          "description": "Grid Column: col-7"
+        },
+        {
+          "name": "col-8",
+          "description": "Grid Column: col-8"
+        },
+        {
+          "name": "col-9",
+          "description": "Grid Column: col-9"
+        },
+        {
+          "name": "col-auto",
+          "description": "Grid Column: col-auto"
+        },
+        {
+          "name": "col-form-label",
+          "description": "Grid Column: col-form-label"
+        },
+        {
+          "name": "col-form-label-lg",
+          "description": "Grid Column: col-form-label-lg"
+        },
+        {
+          "name": "col-form-label-sm",
+          "description": "Grid Column: col-form-label-sm"
+        },
+        {
+          "name": "col-lg",
+          "description": "Grid Column: col-lg"
+        },
+        {
+          "name": "col-lg-1",
+          "description": "Grid Column: col-lg-1"
+        },
+        {
+          "name": "col-lg-10",
+          "description": "Grid Column: col-lg-10"
+        },
+        {
+          "name": "col-lg-11",
+          "description": "Grid Column: col-lg-11"
+        },
+        {
+          "name": "col-lg-12",
+          "description": "Grid Column: col-lg-12"
+        },
+        {
+          "name": "col-lg-2",
+          "description": "Grid Column: col-lg-2"
+        },
+        {
+          "name": "col-lg-3",
+          "description": "Grid Column: col-lg-3"
+        },
+        {
+          "name": "col-lg-4",
+          "description": "Grid Column: col-lg-4"
+        },
+        {
+          "name": "col-lg-5",
+          "description": "Grid Column: col-lg-5"
+        },
+        {
+          "name": "col-lg-6",
+          "description": "Grid Column: col-lg-6"
+        },
+        {
+          "name": "col-lg-7",
+          "description": "Grid Column: col-lg-7"
+        },
+        {
+          "name": "col-lg-8",
+          "description": "Grid Column: col-lg-8"
+        },
+        {
+          "name": "col-lg-9",
+          "description": "Grid Column: col-lg-9"
+        },
+        {
+          "name": "col-lg-auto",
+          "description": "Grid Column: col-lg-auto"
+        },
+        {
+          "name": "col-md",
+          "description": "Grid Column: col-md"
+        },
+        {
+          "name": "col-md-1",
+          "description": "Grid Column: col-md-1"
+        },
+        {
+          "name": "col-md-10",
+          "description": "Grid Column: col-md-10"
+        },
+        {
+          "name": "col-md-11",
+          "description": "Grid Column: col-md-11"
+        },
+        {
+          "name": "col-md-12",
+          "description": "Grid Column: col-md-12"
+        },
+        {
+          "name": "col-md-2",
+          "description": "Grid Column: col-md-2"
+        },
+        {
+          "name": "col-md-3",
+          "description": "Grid Column: col-md-3"
+        },
+        {
+          "name": "col-md-4",
+          "description": "Grid Column: col-md-4"
+        },
+        {
+          "name": "col-md-5",
+          "description": "Grid Column: col-md-5"
+        },
+        {
+          "name": "col-md-6",
+          "description": "Grid Column: col-md-6"
+        },
+        {
+          "name": "col-md-7",
+          "description": "Grid Column: col-md-7"
+        },
+        {
+          "name": "col-md-8",
+          "description": "Grid Column: col-md-8"
+        },
+        {
+          "name": "col-md-9",
+          "description": "Grid Column: col-md-9"
+        },
+        {
+          "name": "col-md-auto",
+          "description": "Grid Column: col-md-auto"
+        },
+        {
+          "name": "col-sm",
+          "description": "Grid Column: col-sm"
+        },
+        {
+          "name": "col-sm-1",
+          "description": "Grid Column: col-sm-1"
+        },
+        {
+          "name": "col-sm-10",
+          "description": "Grid Column: col-sm-10"
+        },
+        {
+          "name": "col-sm-11",
+          "description": "Grid Column: col-sm-11"
+        },
+        {
+          "name": "col-sm-12",
+          "description": "Grid Column: col-sm-12"
+        },
+        {
+          "name": "col-sm-2",
+          "description": "Grid Column: col-sm-2"
+        },
+        {
+          "name": "col-sm-3",
+          "description": "Grid Column: col-sm-3"
+        },
+        {
+          "name": "col-sm-4",
+          "description": "Grid Column: col-sm-4"
+        },
+        {
+          "name": "col-sm-5",
+          "description": "Grid Column: col-sm-5"
+        },
+        {
+          "name": "col-sm-6",
+          "description": "Grid Column: col-sm-6"
+        },
+        {
+          "name": "col-sm-7",
+          "description": "Grid Column: col-sm-7"
+        },
+        {
+          "name": "col-sm-8",
+          "description": "Grid Column: col-sm-8"
+        },
+        {
+          "name": "col-sm-9",
+          "description": "Grid Column: col-sm-9"
+        },
+        {
+          "name": "col-sm-auto",
+          "description": "Grid Column: col-sm-auto"
+        },
+        {
+          "name": "col-xl",
+          "description": "Grid Column: col-xl"
+        },
+        {
+          "name": "col-xl-1",
+          "description": "Grid Column: col-xl-1"
+        },
+        {
+          "name": "col-xl-10",
+          "description": "Grid Column: col-xl-10"
+        },
+        {
+          "name": "col-xl-11",
+          "description": "Grid Column: col-xl-11"
+        },
+        {
+          "name": "col-xl-12",
+          "description": "Grid Column: col-xl-12"
+        },
+        {
+          "name": "col-xl-2",
+          "description": "Grid Column: col-xl-2"
+        },
+        {
+          "name": "col-xl-3",
+          "description": "Grid Column: col-xl-3"
+        },
+        {
+          "name": "col-xl-4",
+          "description": "Grid Column: col-xl-4"
+        },
+        {
+          "name": "col-xl-5",
+          "description": "Grid Column: col-xl-5"
+        },
+        {
+          "name": "col-xl-6",
+          "description": "Grid Column: col-xl-6"
+        },
+        {
+          "name": "col-xl-7",
+          "description": "Grid Column: col-xl-7"
+        },
+        {
+          "name": "col-xl-8",
+          "description": "Grid Column: col-xl-8"
+        },
+        {
+          "name": "col-xl-9",
+          "description": "Grid Column: col-xl-9"
+        },
+        {
+          "name": "col-xl-auto",
+          "description": "Grid Column: col-xl-auto"
+        },
+        {
+          "name": "col-xxl",
+          "description": "Grid Column: col-xxl"
+        },
+        {
+          "name": "col-xxl-1",
+          "description": "Grid Column: col-xxl-1"
+        },
+        {
+          "name": "col-xxl-10",
+          "description": "Grid Column: col-xxl-10"
+        },
+        {
+          "name": "col-xxl-11",
+          "description": "Grid Column: col-xxl-11"
+        },
+        {
+          "name": "col-xxl-12",
+          "description": "Grid Column: col-xxl-12"
+        },
+        {
+          "name": "col-xxl-2",
+          "description": "Grid Column: col-xxl-2"
+        },
+        {
+          "name": "col-xxl-3",
+          "description": "Grid Column: col-xxl-3"
+        },
+        {
+          "name": "col-xxl-4",
+          "description": "Grid Column: col-xxl-4"
+        },
+        {
+          "name": "col-xxl-5",
+          "description": "Grid Column: col-xxl-5"
+        },
+        {
+          "name": "col-xxl-6",
+          "description": "Grid Column: col-xxl-6"
+        },
+        {
+          "name": "col-xxl-7",
+          "description": "Grid Column: col-xxl-7"
+        },
+        {
+          "name": "col-xxl-8",
+          "description": "Grid Column: col-xxl-8"
+        },
+        {
+          "name": "col-xxl-9",
+          "description": "Grid Column: col-xxl-9"
+        },
+        {
+          "name": "col-xxl-auto",
+          "description": "Grid Column: col-xxl-auto"
+        },
+        {
+          "name": "collapse",
+          "description": "Grid Column: collapse"
+        },
+        {
+          "name": "collapse-horizontal",
+          "description": "Grid Column: collapse-horizontal"
+        },
+        {
+          "name": "collapsed",
+          "description": "Grid Column: collapsed"
+        },
+        {
+          "name": "collapsing",
+          "description": "Grid Column: collapsing"
+        },
+        {
+          "name": "column-gap-0",
+          "description": "Grid Column: column-gap-0"
+        },
+        {
+          "name": "column-gap-1",
+          "description": "Grid Column: column-gap-1"
+        },
+        {
+          "name": "column-gap-2",
+          "description": "Grid Column: column-gap-2"
+        },
+        {
+          "name": "column-gap-3",
+          "description": "Grid Column: column-gap-3"
+        },
+        {
+          "name": "column-gap-4",
+          "description": "Grid Column: column-gap-4"
+        },
+        {
+          "name": "column-gap-5",
+          "description": "Grid Column: column-gap-5"
+        },
+        {
+          "name": "column-gap-lg-0",
+          "description": "Grid Column: column-gap-lg-0"
+        },
+        {
+          "name": "column-gap-lg-1",
+          "description": "Grid Column: column-gap-lg-1"
+        },
+        {
+          "name": "column-gap-lg-2",
+          "description": "Grid Column: column-gap-lg-2"
+        },
+        {
+          "name": "column-gap-lg-3",
+          "description": "Grid Column: column-gap-lg-3"
+        },
+        {
+          "name": "column-gap-lg-4",
+          "description": "Grid Column: column-gap-lg-4"
+        },
+        {
+          "name": "column-gap-lg-5",
+          "description": "Grid Column: column-gap-lg-5"
+        },
+        {
+          "name": "column-gap-md-0",
+          "description": "Grid Column: column-gap-md-0"
+        },
+        {
+          "name": "column-gap-md-1",
+          "description": "Grid Column: column-gap-md-1"
+        },
+        {
+          "name": "column-gap-md-2",
+          "description": "Grid Column: column-gap-md-2"
+        },
+        {
+          "name": "column-gap-md-3",
+          "description": "Grid Column: column-gap-md-3"
+        },
+        {
+          "name": "column-gap-md-4",
+          "description": "Grid Column: column-gap-md-4"
+        },
+        {
+          "name": "column-gap-md-5",
+          "description": "Grid Column: column-gap-md-5"
+        },
+        {
+          "name": "column-gap-sm-0",
+          "description": "Grid Column: column-gap-sm-0"
+        },
+        {
+          "name": "column-gap-sm-1",
+          "description": "Grid Column: column-gap-sm-1"
+        },
+        {
+          "name": "column-gap-sm-2",
+          "description": "Grid Column: column-gap-sm-2"
+        },
+        {
+          "name": "column-gap-sm-3",
+          "description": "Grid Column: column-gap-sm-3"
+        },
+        {
+          "name": "column-gap-sm-4",
+          "description": "Grid Column: column-gap-sm-4"
+        },
+        {
+          "name": "column-gap-sm-5",
+          "description": "Grid Column: column-gap-sm-5"
+        },
+        {
+          "name": "column-gap-xl-0",
+          "description": "Grid Column: column-gap-xl-0"
+        },
+        {
+          "name": "column-gap-xl-1",
+          "description": "Grid Column: column-gap-xl-1"
+        },
+        {
+          "name": "column-gap-xl-2",
+          "description": "Grid Column: column-gap-xl-2"
+        },
+        {
+          "name": "column-gap-xl-3",
+          "description": "Grid Column: column-gap-xl-3"
+        },
+        {
+          "name": "column-gap-xl-4",
+          "description": "Grid Column: column-gap-xl-4"
+        },
+        {
+          "name": "column-gap-xl-5",
+          "description": "Grid Column: column-gap-xl-5"
+        },
+        {
+          "name": "column-gap-xxl-0",
+          "description": "Grid Column: column-gap-xxl-0"
+        },
+        {
+          "name": "column-gap-xxl-1",
+          "description": "Grid Column: column-gap-xxl-1"
+        },
+        {
+          "name": "column-gap-xxl-2",
+          "description": "Grid Column: column-gap-xxl-2"
+        },
+        {
+          "name": "column-gap-xxl-3",
+          "description": "Grid Column: column-gap-xxl-3"
+        },
+        {
+          "name": "column-gap-xxl-4",
+          "description": "Grid Column: column-gap-xxl-4"
+        },
+        {
+          "name": "column-gap-xxl-5",
+          "description": "Grid Column: column-gap-xxl-5"
+        },
+        {
+          "name": "container",
+          "description": "Container: container"
+        },
+        {
+          "name": "container-fluid",
+          "description": "Container: container-fluid"
+        },
+        {
+          "name": "container-lg",
+          "description": "Container: container-lg"
+        },
+        {
+          "name": "container-md",
+          "description": "Container: container-md"
+        },
+        {
+          "name": "container-sm",
+          "description": "Container: container-sm"
+        },
+        {
+          "name": "container-xl",
+          "description": "Container: container-xl"
+        },
+        {
+          "name": "container-xxl",
+          "description": "Container: container-xxl"
+        },
+        {
+          "name": "d-block",
+          "description": "Display: d-block"
+        },
+        {
+          "name": "d-flex",
+          "description": "Display: d-flex"
+        },
+        {
+          "name": "d-grid",
+          "description": "Display: d-grid"
+        },
+        {
+          "name": "d-inline",
+          "description": "Display: d-inline"
+        },
+        {
+          "name": "d-inline-block",
+          "description": "Display: d-inline-block"
+        },
+        {
+          "name": "d-inline-flex",
+          "description": "Display: d-inline-flex"
+        },
+        {
+          "name": "d-inline-grid",
+          "description": "Display: d-inline-grid"
+        },
+        {
+          "name": "d-lg-block",
+          "description": "Display: d-lg-block"
+        },
+        {
+          "name": "d-lg-flex",
+          "description": "Display: d-lg-flex"
+        },
+        {
+          "name": "d-lg-grid",
+          "description": "Display: d-lg-grid"
+        },
+        {
+          "name": "d-lg-inline",
+          "description": "Display: d-lg-inline"
+        },
+        {
+          "name": "d-lg-inline-block",
+          "description": "Display: d-lg-inline-block"
+        },
+        {
+          "name": "d-lg-inline-flex",
+          "description": "Display: d-lg-inline-flex"
+        },
+        {
+          "name": "d-lg-inline-grid",
+          "description": "Display: d-lg-inline-grid"
+        },
+        {
+          "name": "d-lg-none",
+          "description": "Display: d-lg-none"
+        },
+        {
+          "name": "d-lg-table",
+          "description": "Display: d-lg-table"
+        },
+        {
+          "name": "d-lg-table-cell",
+          "description": "Display: d-lg-table-cell"
+        },
+        {
+          "name": "d-lg-table-row",
+          "description": "Display: d-lg-table-row"
+        },
+        {
+          "name": "d-md-block",
+          "description": "Display: d-md-block"
+        },
+        {
+          "name": "d-md-flex",
+          "description": "Display: d-md-flex"
+        },
+        {
+          "name": "d-md-grid",
+          "description": "Display: d-md-grid"
+        },
+        {
+          "name": "d-md-inline",
+          "description": "Display: d-md-inline"
+        },
+        {
+          "name": "d-md-inline-block",
+          "description": "Display: d-md-inline-block"
+        },
+        {
+          "name": "d-md-inline-flex",
+          "description": "Display: d-md-inline-flex"
+        },
+        {
+          "name": "d-md-inline-grid",
+          "description": "Display: d-md-inline-grid"
+        },
+        {
+          "name": "d-md-none",
+          "description": "Display: d-md-none"
+        },
+        {
+          "name": "d-md-table",
+          "description": "Display: d-md-table"
+        },
+        {
+          "name": "d-md-table-cell",
+          "description": "Display: d-md-table-cell"
+        },
+        {
+          "name": "d-md-table-row",
+          "description": "Display: d-md-table-row"
+        },
+        {
+          "name": "d-none",
+          "description": "Display: d-none"
+        },
+        {
+          "name": "d-print-block",
+          "description": "Display: d-print-block"
+        },
+        {
+          "name": "d-print-flex",
+          "description": "Display: d-print-flex"
+        },
+        {
+          "name": "d-print-grid",
+          "description": "Display: d-print-grid"
+        },
+        {
+          "name": "d-print-inline",
+          "description": "Display: d-print-inline"
+        },
+        {
+          "name": "d-print-inline-block",
+          "description": "Display: d-print-inline-block"
+        },
+        {
+          "name": "d-print-inline-flex",
+          "description": "Display: d-print-inline-flex"
+        },
+        {
+          "name": "d-print-inline-grid",
+          "description": "Display: d-print-inline-grid"
+        },
+        {
+          "name": "d-print-none",
+          "description": "Display: d-print-none"
+        },
+        {
+          "name": "d-print-table",
+          "description": "Display: d-print-table"
+        },
+        {
+          "name": "d-print-table-cell",
+          "description": "Display: d-print-table-cell"
+        },
+        {
+          "name": "d-print-table-row",
+          "description": "Display: d-print-table-row"
+        },
+        {
+          "name": "d-sm-block",
+          "description": "Display: d-sm-block"
+        },
+        {
+          "name": "d-sm-flex",
+          "description": "Display: d-sm-flex"
+        },
+        {
+          "name": "d-sm-grid",
+          "description": "Display: d-sm-grid"
+        },
+        {
+          "name": "d-sm-inline",
+          "description": "Display: d-sm-inline"
+        },
+        {
+          "name": "d-sm-inline-block",
+          "description": "Display: d-sm-inline-block"
+        },
+        {
+          "name": "d-sm-inline-flex",
+          "description": "Display: d-sm-inline-flex"
+        },
+        {
+          "name": "d-sm-inline-grid",
+          "description": "Display: d-sm-inline-grid"
+        },
+        {
+          "name": "d-sm-none",
+          "description": "Display: d-sm-none"
+        },
+        {
+          "name": "d-sm-table",
+          "description": "Display: d-sm-table"
+        },
+        {
+          "name": "d-sm-table-cell",
+          "description": "Display: d-sm-table-cell"
+        },
+        {
+          "name": "d-sm-table-row",
+          "description": "Display: d-sm-table-row"
+        },
+        {
+          "name": "d-table",
+          "description": "Display: d-table"
+        },
+        {
+          "name": "d-table-cell",
+          "description": "Display: d-table-cell"
+        },
+        {
+          "name": "d-table-row",
+          "description": "Display: d-table-row"
+        },
+        {
+          "name": "d-xl-block",
+          "description": "Display: d-xl-block"
+        },
+        {
+          "name": "d-xl-flex",
+          "description": "Display: d-xl-flex"
+        },
+        {
+          "name": "d-xl-grid",
+          "description": "Display: d-xl-grid"
+        },
+        {
+          "name": "d-xl-inline",
+          "description": "Display: d-xl-inline"
+        },
+        {
+          "name": "d-xl-inline-block",
+          "description": "Display: d-xl-inline-block"
+        },
+        {
+          "name": "d-xl-inline-flex",
+          "description": "Display: d-xl-inline-flex"
+        },
+        {
+          "name": "d-xl-inline-grid",
+          "description": "Display: d-xl-inline-grid"
+        },
+        {
+          "name": "d-xl-none",
+          "description": "Display: d-xl-none"
+        },
+        {
+          "name": "d-xl-table",
+          "description": "Display: d-xl-table"
+        },
+        {
+          "name": "d-xl-table-cell",
+          "description": "Display: d-xl-table-cell"
+        },
+        {
+          "name": "d-xl-table-row",
+          "description": "Display: d-xl-table-row"
+        },
+        {
+          "name": "d-xxl-block",
+          "description": "Display: d-xxl-block"
+        },
+        {
+          "name": "d-xxl-flex",
+          "description": "Display: d-xxl-flex"
+        },
+        {
+          "name": "d-xxl-grid",
+          "description": "Display: d-xxl-grid"
+        },
+        {
+          "name": "d-xxl-inline",
+          "description": "Display: d-xxl-inline"
+        },
+        {
+          "name": "d-xxl-inline-block",
+          "description": "Display: d-xxl-inline-block"
+        },
+        {
+          "name": "d-xxl-inline-flex",
+          "description": "Display: d-xxl-inline-flex"
+        },
+        {
+          "name": "d-xxl-inline-grid",
+          "description": "Display: d-xxl-inline-grid"
+        },
+        {
+          "name": "d-xxl-none",
+          "description": "Display: d-xxl-none"
+        },
+        {
+          "name": "d-xxl-table",
+          "description": "Display: d-xxl-table"
+        },
+        {
+          "name": "d-xxl-table-cell",
+          "description": "Display: d-xxl-table-cell"
+        },
+        {
+          "name": "d-xxl-table-row",
+          "description": "Display: d-xxl-table-row"
+        },
+        {
+          "name": "flex-column",
+          "description": "Flexbox: flex-column"
+        },
+        {
+          "name": "flex-column-reverse",
+          "description": "Flexbox: flex-column-reverse"
+        },
+        {
+          "name": "flex-fill",
+          "description": "Flexbox: flex-fill"
+        },
+        {
+          "name": "flex-grow-0",
+          "description": "Flexbox: flex-grow-0"
+        },
+        {
+          "name": "flex-grow-1",
+          "description": "Flexbox: flex-grow-1"
+        },
+        {
+          "name": "flex-lg-column",
+          "description": "Flexbox: flex-lg-column"
+        },
+        {
+          "name": "flex-lg-column-reverse",
+          "description": "Flexbox: flex-lg-column-reverse"
+        },
+        {
+          "name": "flex-lg-fill",
+          "description": "Flexbox: flex-lg-fill"
+        },
+        {
+          "name": "flex-lg-grow-0",
+          "description": "Flexbox: flex-lg-grow-0"
+        },
+        {
+          "name": "flex-lg-grow-1",
+          "description": "Flexbox: flex-lg-grow-1"
+        },
+        {
+          "name": "flex-lg-nowrap",
+          "description": "Flexbox: flex-lg-nowrap"
+        },
+        {
+          "name": "flex-lg-row",
+          "description": "Flexbox: flex-lg-row"
+        },
+        {
+          "name": "flex-lg-row-reverse",
+          "description": "Flexbox: flex-lg-row-reverse"
+        },
+        {
+          "name": "flex-lg-shrink-0",
+          "description": "Flexbox: flex-lg-shrink-0"
+        },
+        {
+          "name": "flex-lg-shrink-1",
+          "description": "Flexbox: flex-lg-shrink-1"
+        },
+        {
+          "name": "flex-lg-wrap",
+          "description": "Flexbox: flex-lg-wrap"
+        },
+        {
+          "name": "flex-lg-wrap-reverse",
+          "description": "Flexbox: flex-lg-wrap-reverse"
+        },
+        {
+          "name": "flex-md-column",
+          "description": "Flexbox: flex-md-column"
+        },
+        {
+          "name": "flex-md-column-reverse",
+          "description": "Flexbox: flex-md-column-reverse"
+        },
+        {
+          "name": "flex-md-fill",
+          "description": "Flexbox: flex-md-fill"
+        },
+        {
+          "name": "flex-md-grow-0",
+          "description": "Flexbox: flex-md-grow-0"
+        },
+        {
+          "name": "flex-md-grow-1",
+          "description": "Flexbox: flex-md-grow-1"
+        },
+        {
+          "name": "flex-md-nowrap",
+          "description": "Flexbox: flex-md-nowrap"
+        },
+        {
+          "name": "flex-md-row",
+          "description": "Flexbox: flex-md-row"
+        },
+        {
+          "name": "flex-md-row-reverse",
+          "description": "Flexbox: flex-md-row-reverse"
+        },
+        {
+          "name": "flex-md-shrink-0",
+          "description": "Flexbox: flex-md-shrink-0"
+        },
+        {
+          "name": "flex-md-shrink-1",
+          "description": "Flexbox: flex-md-shrink-1"
+        },
+        {
+          "name": "flex-md-wrap",
+          "description": "Flexbox: flex-md-wrap"
+        },
+        {
+          "name": "flex-md-wrap-reverse",
+          "description": "Flexbox: flex-md-wrap-reverse"
+        },
+        {
+          "name": "flex-nowrap",
+          "description": "Flexbox: flex-nowrap"
+        },
+        {
+          "name": "flex-row",
+          "description": "Flexbox: flex-row"
+        },
+        {
+          "name": "flex-row-reverse",
+          "description": "Flexbox: flex-row-reverse"
+        },
+        {
+          "name": "flex-shrink-0",
+          "description": "Flexbox: flex-shrink-0"
+        },
+        {
+          "name": "flex-shrink-1",
+          "description": "Flexbox: flex-shrink-1"
+        },
+        {
+          "name": "flex-sm-column",
+          "description": "Flexbox: flex-sm-column"
+        },
+        {
+          "name": "flex-sm-column-reverse",
+          "description": "Flexbox: flex-sm-column-reverse"
+        },
+        {
+          "name": "flex-sm-fill",
+          "description": "Flexbox: flex-sm-fill"
+        },
+        {
+          "name": "flex-sm-grow-0",
+          "description": "Flexbox: flex-sm-grow-0"
+        },
+        {
+          "name": "flex-sm-grow-1",
+          "description": "Flexbox: flex-sm-grow-1"
+        },
+        {
+          "name": "flex-sm-nowrap",
+          "description": "Flexbox: flex-sm-nowrap"
+        },
+        {
+          "name": "flex-sm-row",
+          "description": "Flexbox: flex-sm-row"
+        },
+        {
+          "name": "flex-sm-row-reverse",
+          "description": "Flexbox: flex-sm-row-reverse"
+        },
+        {
+          "name": "flex-sm-shrink-0",
+          "description": "Flexbox: flex-sm-shrink-0"
+        },
+        {
+          "name": "flex-sm-shrink-1",
+          "description": "Flexbox: flex-sm-shrink-1"
+        },
+        {
+          "name": "flex-sm-wrap",
+          "description": "Flexbox: flex-sm-wrap"
+        },
+        {
+          "name": "flex-sm-wrap-reverse",
+          "description": "Flexbox: flex-sm-wrap-reverse"
+        },
+        {
+          "name": "flex-wrap",
+          "description": "Flexbox: flex-wrap"
+        },
+        {
+          "name": "flex-wrap-reverse",
+          "description": "Flexbox: flex-wrap-reverse"
+        },
+        {
+          "name": "flex-xl-column",
+          "description": "Flexbox: flex-xl-column"
+        },
+        {
+          "name": "flex-xl-column-reverse",
+          "description": "Flexbox: flex-xl-column-reverse"
+        },
+        {
+          "name": "flex-xl-fill",
+          "description": "Flexbox: flex-xl-fill"
+        },
+        {
+          "name": "flex-xl-grow-0",
+          "description": "Flexbox: flex-xl-grow-0"
+        },
+        {
+          "name": "flex-xl-grow-1",
+          "description": "Flexbox: flex-xl-grow-1"
+        },
+        {
+          "name": "flex-xl-nowrap",
+          "description": "Flexbox: flex-xl-nowrap"
+        },
+        {
+          "name": "flex-xl-row",
+          "description": "Flexbox: flex-xl-row"
+        },
+        {
+          "name": "flex-xl-row-reverse",
+          "description": "Flexbox: flex-xl-row-reverse"
+        },
+        {
+          "name": "flex-xl-shrink-0",
+          "description": "Flexbox: flex-xl-shrink-0"
+        },
+        {
+          "name": "flex-xl-shrink-1",
+          "description": "Flexbox: flex-xl-shrink-1"
+        },
+        {
+          "name": "flex-xl-wrap",
+          "description": "Flexbox: flex-xl-wrap"
+        },
+        {
+          "name": "flex-xl-wrap-reverse",
+          "description": "Flexbox: flex-xl-wrap-reverse"
+        },
+        {
+          "name": "flex-xxl-column",
+          "description": "Flexbox: flex-xxl-column"
+        },
+        {
+          "name": "flex-xxl-column-reverse",
+          "description": "Flexbox: flex-xxl-column-reverse"
+        },
+        {
+          "name": "flex-xxl-fill",
+          "description": "Flexbox: flex-xxl-fill"
+        },
+        {
+          "name": "flex-xxl-grow-0",
+          "description": "Flexbox: flex-xxl-grow-0"
+        },
+        {
+          "name": "flex-xxl-grow-1",
+          "description": "Flexbox: flex-xxl-grow-1"
+        },
+        {
+          "name": "flex-xxl-nowrap",
+          "description": "Flexbox: flex-xxl-nowrap"
+        },
+        {
+          "name": "flex-xxl-row",
+          "description": "Flexbox: flex-xxl-row"
+        },
+        {
+          "name": "flex-xxl-row-reverse",
+          "description": "Flexbox: flex-xxl-row-reverse"
+        },
+        {
+          "name": "flex-xxl-shrink-0",
+          "description": "Flexbox: flex-xxl-shrink-0"
+        },
+        {
+          "name": "flex-xxl-shrink-1",
+          "description": "Flexbox: flex-xxl-shrink-1"
+        },
+        {
+          "name": "flex-xxl-wrap",
+          "description": "Flexbox: flex-xxl-wrap"
+        },
+        {
+          "name": "flex-xxl-wrap-reverse",
+          "description": "Flexbox: flex-xxl-wrap-reverse"
+        },
+        {
+          "name": "g-0",
+          "description": "Gap: g-0"
+        },
+        {
+          "name": "g-1",
+          "description": "Gap: g-1"
+        },
+        {
+          "name": "g-2",
+          "description": "Gap: g-2"
+        },
+        {
+          "name": "g-3",
+          "description": "Gap: g-3"
+        },
+        {
+          "name": "g-4",
+          "description": "Gap: g-4"
+        },
+        {
+          "name": "g-5",
+          "description": "Gap: g-5"
+        },
+        {
+          "name": "g-lg-0",
+          "description": "Gap: g-lg-0"
+        },
+        {
+          "name": "g-lg-1",
+          "description": "Gap: g-lg-1"
+        },
+        {
+          "name": "g-lg-2",
+          "description": "Gap: g-lg-2"
+        },
+        {
+          "name": "g-lg-3",
+          "description": "Gap: g-lg-3"
+        },
+        {
+          "name": "g-lg-4",
+          "description": "Gap: g-lg-4"
+        },
+        {
+          "name": "g-lg-5",
+          "description": "Gap: g-lg-5"
+        },
+        {
+          "name": "g-md-0",
+          "description": "Gap: g-md-0"
+        },
+        {
+          "name": "g-md-1",
+          "description": "Gap: g-md-1"
+        },
+        {
+          "name": "g-md-2",
+          "description": "Gap: g-md-2"
+        },
+        {
+          "name": "g-md-3",
+          "description": "Gap: g-md-3"
+        },
+        {
+          "name": "g-md-4",
+          "description": "Gap: g-md-4"
+        },
+        {
+          "name": "g-md-5",
+          "description": "Gap: g-md-5"
+        },
+        {
+          "name": "g-sm-0",
+          "description": "Gap: g-sm-0"
+        },
+        {
+          "name": "g-sm-1",
+          "description": "Gap: g-sm-1"
+        },
+        {
+          "name": "g-sm-2",
+          "description": "Gap: g-sm-2"
+        },
+        {
+          "name": "g-sm-3",
+          "description": "Gap: g-sm-3"
+        },
+        {
+          "name": "g-sm-4",
+          "description": "Gap: g-sm-4"
+        },
+        {
+          "name": "g-sm-5",
+          "description": "Gap: g-sm-5"
+        },
+        {
+          "name": "g-xl-0",
+          "description": "Gap: g-xl-0"
+        },
+        {
+          "name": "g-xl-1",
+          "description": "Gap: g-xl-1"
+        },
+        {
+          "name": "g-xl-2",
+          "description": "Gap: g-xl-2"
+        },
+        {
+          "name": "g-xl-3",
+          "description": "Gap: g-xl-3"
+        },
+        {
+          "name": "g-xl-4",
+          "description": "Gap: g-xl-4"
+        },
+        {
+          "name": "g-xl-5",
+          "description": "Gap: g-xl-5"
+        },
+        {
+          "name": "g-xxl-0",
+          "description": "Gap: g-xxl-0"
+        },
+        {
+          "name": "g-xxl-1",
+          "description": "Gap: g-xxl-1"
+        },
+        {
+          "name": "g-xxl-2",
+          "description": "Gap: g-xxl-2"
+        },
+        {
+          "name": "g-xxl-3",
+          "description": "Gap: g-xxl-3"
+        },
+        {
+          "name": "g-xxl-4",
+          "description": "Gap: g-xxl-4"
+        },
+        {
+          "name": "g-xxl-5",
+          "description": "Gap: g-xxl-5"
+        },
+        {
+          "name": "gap-0",
+          "description": "Gap: gap-0"
+        },
+        {
+          "name": "gap-1",
+          "description": "Gap: gap-1"
+        },
+        {
+          "name": "gap-2",
+          "description": "Gap: gap-2"
+        },
+        {
+          "name": "gap-3",
+          "description": "Gap: gap-3"
+        },
+        {
+          "name": "gap-4",
+          "description": "Gap: gap-4"
+        },
+        {
+          "name": "gap-5",
+          "description": "Gap: gap-5"
+        },
+        {
+          "name": "gap-lg-0",
+          "description": "Gap: gap-lg-0"
+        },
+        {
+          "name": "gap-lg-1",
+          "description": "Gap: gap-lg-1"
+        },
+        {
+          "name": "gap-lg-2",
+          "description": "Gap: gap-lg-2"
+        },
+        {
+          "name": "gap-lg-3",
+          "description": "Gap: gap-lg-3"
+        },
+        {
+          "name": "gap-lg-4",
+          "description": "Gap: gap-lg-4"
+        },
+        {
+          "name": "gap-lg-5",
+          "description": "Gap: gap-lg-5"
+        },
+        {
+          "name": "gap-md-0",
+          "description": "Gap: gap-md-0"
+        },
+        {
+          "name": "gap-md-1",
+          "description": "Gap: gap-md-1"
+        },
+        {
+          "name": "gap-md-2",
+          "description": "Gap: gap-md-2"
+        },
+        {
+          "name": "gap-md-3",
+          "description": "Gap: gap-md-3"
+        },
+        {
+          "name": "gap-md-4",
+          "description": "Gap: gap-md-4"
+        },
+        {
+          "name": "gap-md-5",
+          "description": "Gap: gap-md-5"
+        },
+        {
+          "name": "gap-sm-0",
+          "description": "Gap: gap-sm-0"
+        },
+        {
+          "name": "gap-sm-1",
+          "description": "Gap: gap-sm-1"
+        },
+        {
+          "name": "gap-sm-2",
+          "description": "Gap: gap-sm-2"
+        },
+        {
+          "name": "gap-sm-3",
+          "description": "Gap: gap-sm-3"
+        },
+        {
+          "name": "gap-sm-4",
+          "description": "Gap: gap-sm-4"
+        },
+        {
+          "name": "gap-sm-5",
+          "description": "Gap: gap-sm-5"
+        },
+        {
+          "name": "gap-xl-0",
+          "description": "Gap: gap-xl-0"
+        },
+        {
+          "name": "gap-xl-1",
+          "description": "Gap: gap-xl-1"
+        },
+        {
+          "name": "gap-xl-2",
+          "description": "Gap: gap-xl-2"
+        },
+        {
+          "name": "gap-xl-3",
+          "description": "Gap: gap-xl-3"
+        },
+        {
+          "name": "gap-xl-4",
+          "description": "Gap: gap-xl-4"
+        },
+        {
+          "name": "gap-xl-5",
+          "description": "Gap: gap-xl-5"
+        },
+        {
+          "name": "gap-xxl-0",
+          "description": "Gap: gap-xxl-0"
+        },
+        {
+          "name": "gap-xxl-1",
+          "description": "Gap: gap-xxl-1"
+        },
+        {
+          "name": "gap-xxl-2",
+          "description": "Gap: gap-xxl-2"
+        },
+        {
+          "name": "gap-xxl-3",
+          "description": "Gap: gap-xxl-3"
+        },
+        {
+          "name": "gap-xxl-4",
+          "description": "Gap: gap-xxl-4"
+        },
+        {
+          "name": "gap-xxl-5",
+          "description": "Gap: gap-xxl-5"
+        },
+        {
+          "name": "gx-0",
+          "description": "gx-0"
+        },
+        {
+          "name": "gx-1",
+          "description": "gx-1"
+        },
+        {
+          "name": "gx-2",
+          "description": "gx-2"
+        },
+        {
+          "name": "gx-3",
+          "description": "gx-3"
+        },
+        {
+          "name": "gx-4",
+          "description": "gx-4"
+        },
+        {
+          "name": "gx-5",
+          "description": "gx-5"
+        },
+        {
+          "name": "gx-lg-0",
+          "description": "gx-lg-0"
+        },
+        {
+          "name": "gx-lg-1",
+          "description": "gx-lg-1"
+        },
+        {
+          "name": "gx-lg-2",
+          "description": "gx-lg-2"
+        },
+        {
+          "name": "gx-lg-3",
+          "description": "gx-lg-3"
+        },
+        {
+          "name": "gx-lg-4",
+          "description": "gx-lg-4"
+        },
+        {
+          "name": "gx-lg-5",
+          "description": "gx-lg-5"
+        },
+        {
+          "name": "gx-md-0",
+          "description": "gx-md-0"
+        },
+        {
+          "name": "gx-md-1",
+          "description": "gx-md-1"
+        },
+        {
+          "name": "gx-md-2",
+          "description": "gx-md-2"
+        },
+        {
+          "name": "gx-md-3",
+          "description": "gx-md-3"
+        },
+        {
+          "name": "gx-md-4",
+          "description": "gx-md-4"
+        },
+        {
+          "name": "gx-md-5",
+          "description": "gx-md-5"
+        },
+        {
+          "name": "gx-sm-0",
+          "description": "gx-sm-0"
+        },
+        {
+          "name": "gx-sm-1",
+          "description": "gx-sm-1"
+        },
+        {
+          "name": "gx-sm-2",
+          "description": "gx-sm-2"
+        },
+        {
+          "name": "gx-sm-3",
+          "description": "gx-sm-3"
+        },
+        {
+          "name": "gx-sm-4",
+          "description": "gx-sm-4"
+        },
+        {
+          "name": "gx-sm-5",
+          "description": "gx-sm-5"
+        },
+        {
+          "name": "gx-xl-0",
+          "description": "gx-xl-0"
+        },
+        {
+          "name": "gx-xl-1",
+          "description": "gx-xl-1"
+        },
+        {
+          "name": "gx-xl-2",
+          "description": "gx-xl-2"
+        },
+        {
+          "name": "gx-xl-3",
+          "description": "gx-xl-3"
+        },
+        {
+          "name": "gx-xl-4",
+          "description": "gx-xl-4"
+        },
+        {
+          "name": "gx-xl-5",
+          "description": "gx-xl-5"
+        },
+        {
+          "name": "gx-xxl-0",
+          "description": "gx-xxl-0"
+        },
+        {
+          "name": "gx-xxl-1",
+          "description": "gx-xxl-1"
+        },
+        {
+          "name": "gx-xxl-2",
+          "description": "gx-xxl-2"
+        },
+        {
+          "name": "gx-xxl-3",
+          "description": "gx-xxl-3"
+        },
+        {
+          "name": "gx-xxl-4",
+          "description": "gx-xxl-4"
+        },
+        {
+          "name": "gx-xxl-5",
+          "description": "gx-xxl-5"
+        },
+        {
+          "name": "gy-0",
+          "description": "gy-0"
+        },
+        {
+          "name": "gy-1",
+          "description": "gy-1"
+        },
+        {
+          "name": "gy-2",
+          "description": "gy-2"
+        },
+        {
+          "name": "gy-3",
+          "description": "gy-3"
+        },
+        {
+          "name": "gy-4",
+          "description": "gy-4"
+        },
+        {
+          "name": "gy-5",
+          "description": "gy-5"
+        },
+        {
+          "name": "gy-lg-0",
+          "description": "gy-lg-0"
+        },
+        {
+          "name": "gy-lg-1",
+          "description": "gy-lg-1"
+        },
+        {
+          "name": "gy-lg-2",
+          "description": "gy-lg-2"
+        },
+        {
+          "name": "gy-lg-3",
+          "description": "gy-lg-3"
+        },
+        {
+          "name": "gy-lg-4",
+          "description": "gy-lg-4"
+        },
+        {
+          "name": "gy-lg-5",
+          "description": "gy-lg-5"
+        },
+        {
+          "name": "gy-md-0",
+          "description": "gy-md-0"
+        },
+        {
+          "name": "gy-md-1",
+          "description": "gy-md-1"
+        },
+        {
+          "name": "gy-md-2",
+          "description": "gy-md-2"
+        },
+        {
+          "name": "gy-md-3",
+          "description": "gy-md-3"
+        },
+        {
+          "name": "gy-md-4",
+          "description": "gy-md-4"
+        },
+        {
+          "name": "gy-md-5",
+          "description": "gy-md-5"
+        },
+        {
+          "name": "gy-sm-0",
+          "description": "gy-sm-0"
+        },
+        {
+          "name": "gy-sm-1",
+          "description": "gy-sm-1"
+        },
+        {
+          "name": "gy-sm-2",
+          "description": "gy-sm-2"
+        },
+        {
+          "name": "gy-sm-3",
+          "description": "gy-sm-3"
+        },
+        {
+          "name": "gy-sm-4",
+          "description": "gy-sm-4"
+        },
+        {
+          "name": "gy-sm-5",
+          "description": "gy-sm-5"
+        },
+        {
+          "name": "gy-xl-0",
+          "description": "gy-xl-0"
+        },
+        {
+          "name": "gy-xl-1",
+          "description": "gy-xl-1"
+        },
+        {
+          "name": "gy-xl-2",
+          "description": "gy-xl-2"
+        },
+        {
+          "name": "gy-xl-3",
+          "description": "gy-xl-3"
+        },
+        {
+          "name": "gy-xl-4",
+          "description": "gy-xl-4"
+        },
+        {
+          "name": "gy-xl-5",
+          "description": "gy-xl-5"
+        },
+        {
+          "name": "gy-xxl-0",
+          "description": "gy-xxl-0"
+        },
+        {
+          "name": "gy-xxl-1",
+          "description": "gy-xxl-1"
+        },
+        {
+          "name": "gy-xxl-2",
+          "description": "gy-xxl-2"
+        },
+        {
+          "name": "gy-xxl-3",
+          "description": "gy-xxl-3"
+        },
+        {
+          "name": "gy-xxl-4",
+          "description": "gy-xxl-4"
+        },
+        {
+          "name": "gy-xxl-5",
+          "description": "gy-xxl-5"
+        },
+        {
+          "name": "justify-content-around",
+          "description": "Justify Content: justify-content-around"
+        },
+        {
+          "name": "justify-content-between",
+          "description": "Justify Content: justify-content-between"
+        },
+        {
+          "name": "justify-content-center",
+          "description": "Justify Content: justify-content-center"
+        },
+        {
+          "name": "justify-content-end",
+          "description": "Justify Content: justify-content-end"
+        },
+        {
+          "name": "justify-content-evenly",
+          "description": "Justify Content: justify-content-evenly"
+        },
+        {
+          "name": "justify-content-lg-around",
+          "description": "Justify Content: justify-content-lg-around"
+        },
+        {
+          "name": "justify-content-lg-between",
+          "description": "Justify Content: justify-content-lg-between"
+        },
+        {
+          "name": "justify-content-lg-center",
+          "description": "Justify Content: justify-content-lg-center"
+        },
+        {
+          "name": "justify-content-lg-end",
+          "description": "Justify Content: justify-content-lg-end"
+        },
+        {
+          "name": "justify-content-lg-evenly",
+          "description": "Justify Content: justify-content-lg-evenly"
+        },
+        {
+          "name": "justify-content-lg-start",
+          "description": "Justify Content: justify-content-lg-start"
+        },
+        {
+          "name": "justify-content-md-around",
+          "description": "Justify Content: justify-content-md-around"
+        },
+        {
+          "name": "justify-content-md-between",
+          "description": "Justify Content: justify-content-md-between"
+        },
+        {
+          "name": "justify-content-md-center",
+          "description": "Justify Content: justify-content-md-center"
+        },
+        {
+          "name": "justify-content-md-end",
+          "description": "Justify Content: justify-content-md-end"
+        },
+        {
+          "name": "justify-content-md-evenly",
+          "description": "Justify Content: justify-content-md-evenly"
+        },
+        {
+          "name": "justify-content-md-start",
+          "description": "Justify Content: justify-content-md-start"
+        },
+        {
+          "name": "justify-content-sm-around",
+          "description": "Justify Content: justify-content-sm-around"
+        },
+        {
+          "name": "justify-content-sm-between",
+          "description": "Justify Content: justify-content-sm-between"
+        },
+        {
+          "name": "justify-content-sm-center",
+          "description": "Justify Content: justify-content-sm-center"
+        },
+        {
+          "name": "justify-content-sm-end",
+          "description": "Justify Content: justify-content-sm-end"
+        },
+        {
+          "name": "justify-content-sm-evenly",
+          "description": "Justify Content: justify-content-sm-evenly"
+        },
+        {
+          "name": "justify-content-sm-start",
+          "description": "Justify Content: justify-content-sm-start"
+        },
+        {
+          "name": "justify-content-start",
+          "description": "Justify Content: justify-content-start"
+        },
+        {
+          "name": "justify-content-xl-around",
+          "description": "Justify Content: justify-content-xl-around"
+        },
+        {
+          "name": "justify-content-xl-between",
+          "description": "Justify Content: justify-content-xl-between"
+        },
+        {
+          "name": "justify-content-xl-center",
+          "description": "Justify Content: justify-content-xl-center"
+        },
+        {
+          "name": "justify-content-xl-end",
+          "description": "Justify Content: justify-content-xl-end"
+        },
+        {
+          "name": "justify-content-xl-evenly",
+          "description": "Justify Content: justify-content-xl-evenly"
+        },
+        {
+          "name": "justify-content-xl-start",
+          "description": "Justify Content: justify-content-xl-start"
+        },
+        {
+          "name": "justify-content-xxl-around",
+          "description": "Justify Content: justify-content-xxl-around"
+        },
+        {
+          "name": "justify-content-xxl-between",
+          "description": "Justify Content: justify-content-xxl-between"
+        },
+        {
+          "name": "justify-content-xxl-center",
+          "description": "Justify Content: justify-content-xxl-center"
+        },
+        {
+          "name": "justify-content-xxl-end",
+          "description": "Justify Content: justify-content-xxl-end"
+        },
+        {
+          "name": "justify-content-xxl-evenly",
+          "description": "Justify Content: justify-content-xxl-evenly"
+        },
+        {
+          "name": "justify-content-xxl-start",
+          "description": "Justify Content: justify-content-xxl-start"
+        },
+        {
+          "name": "row",
+          "description": "Grid Row: row"
+        },
+        {
+          "name": "row-cols-1",
+          "description": "Grid Row: row-cols-1"
+        },
+        {
+          "name": "row-cols-2",
+          "description": "Grid Row: row-cols-2"
+        },
+        {
+          "name": "row-cols-3",
+          "description": "Grid Row: row-cols-3"
+        },
+        {
+          "name": "row-cols-4",
+          "description": "Grid Row: row-cols-4"
+        },
+        {
+          "name": "row-cols-5",
+          "description": "Grid Row: row-cols-5"
+        },
+        {
+          "name": "row-cols-6",
+          "description": "Grid Row: row-cols-6"
+        },
+        {
+          "name": "row-cols-auto",
+          "description": "Grid Row: row-cols-auto"
+        },
+        {
+          "name": "row-cols-lg-1",
+          "description": "Grid Row: row-cols-lg-1"
+        },
+        {
+          "name": "row-cols-lg-2",
+          "description": "Grid Row: row-cols-lg-2"
+        },
+        {
+          "name": "row-cols-lg-3",
+          "description": "Grid Row: row-cols-lg-3"
+        },
+        {
+          "name": "row-cols-lg-4",
+          "description": "Grid Row: row-cols-lg-4"
+        },
+        {
+          "name": "row-cols-lg-5",
+          "description": "Grid Row: row-cols-lg-5"
+        },
+        {
+          "name": "row-cols-lg-6",
+          "description": "Grid Row: row-cols-lg-6"
+        },
+        {
+          "name": "row-cols-lg-auto",
+          "description": "Grid Row: row-cols-lg-auto"
+        },
+        {
+          "name": "row-cols-md-1",
+          "description": "Grid Row: row-cols-md-1"
+        },
+        {
+          "name": "row-cols-md-2",
+          "description": "Grid Row: row-cols-md-2"
+        },
+        {
+          "name": "row-cols-md-3",
+          "description": "Grid Row: row-cols-md-3"
+        },
+        {
+          "name": "row-cols-md-4",
+          "description": "Grid Row: row-cols-md-4"
+        },
+        {
+          "name": "row-cols-md-5",
+          "description": "Grid Row: row-cols-md-5"
+        },
+        {
+          "name": "row-cols-md-6",
+          "description": "Grid Row: row-cols-md-6"
+        },
+        {
+          "name": "row-cols-md-auto",
+          "description": "Grid Row: row-cols-md-auto"
+        },
+        {
+          "name": "row-cols-sm-1",
+          "description": "Grid Row: row-cols-sm-1"
+        },
+        {
+          "name": "row-cols-sm-2",
+          "description": "Grid Row: row-cols-sm-2"
+        },
+        {
+          "name": "row-cols-sm-3",
+          "description": "Grid Row: row-cols-sm-3"
+        },
+        {
+          "name": "row-cols-sm-4",
+          "description": "Grid Row: row-cols-sm-4"
+        },
+        {
+          "name": "row-cols-sm-5",
+          "description": "Grid Row: row-cols-sm-5"
+        },
+        {
+          "name": "row-cols-sm-6",
+          "description": "Grid Row: row-cols-sm-6"
+        },
+        {
+          "name": "row-cols-sm-auto",
+          "description": "Grid Row: row-cols-sm-auto"
+        },
+        {
+          "name": "row-cols-xl-1",
+          "description": "Grid Row: row-cols-xl-1"
+        },
+        {
+          "name": "row-cols-xl-2",
+          "description": "Grid Row: row-cols-xl-2"
+        },
+        {
+          "name": "row-cols-xl-3",
+          "description": "Grid Row: row-cols-xl-3"
+        },
+        {
+          "name": "row-cols-xl-4",
+          "description": "Grid Row: row-cols-xl-4"
+        },
+        {
+          "name": "row-cols-xl-5",
+          "description": "Grid Row: row-cols-xl-5"
+        },
+        {
+          "name": "row-cols-xl-6",
+          "description": "Grid Row: row-cols-xl-6"
+        },
+        {
+          "name": "row-cols-xl-auto",
+          "description": "Grid Row: row-cols-xl-auto"
+        },
+        {
+          "name": "row-cols-xxl-1",
+          "description": "Grid Row: row-cols-xxl-1"
+        },
+        {
+          "name": "row-cols-xxl-2",
+          "description": "Grid Row: row-cols-xxl-2"
+        },
+        {
+          "name": "row-cols-xxl-3",
+          "description": "Grid Row: row-cols-xxl-3"
+        },
+        {
+          "name": "row-cols-xxl-4",
+          "description": "Grid Row: row-cols-xxl-4"
+        },
+        {
+          "name": "row-cols-xxl-5",
+          "description": "Grid Row: row-cols-xxl-5"
+        },
+        {
+          "name": "row-cols-xxl-6",
+          "description": "Grid Row: row-cols-xxl-6"
+        },
+        {
+          "name": "row-cols-xxl-auto",
+          "description": "Grid Row: row-cols-xxl-auto"
+        },
+        {
+          "name": "row-gap-0",
+          "description": "Grid Row: row-gap-0"
+        },
+        {
+          "name": "row-gap-1",
+          "description": "Grid Row: row-gap-1"
+        },
+        {
+          "name": "row-gap-2",
+          "description": "Grid Row: row-gap-2"
+        },
+        {
+          "name": "row-gap-3",
+          "description": "Grid Row: row-gap-3"
+        },
+        {
+          "name": "row-gap-4",
+          "description": "Grid Row: row-gap-4"
+        },
+        {
+          "name": "row-gap-5",
+          "description": "Grid Row: row-gap-5"
+        },
+        {
+          "name": "row-gap-lg-0",
+          "description": "Grid Row: row-gap-lg-0"
+        },
+        {
+          "name": "row-gap-lg-1",
+          "description": "Grid Row: row-gap-lg-1"
+        },
+        {
+          "name": "row-gap-lg-2",
+          "description": "Grid Row: row-gap-lg-2"
+        },
+        {
+          "name": "row-gap-lg-3",
+          "description": "Grid Row: row-gap-lg-3"
+        },
+        {
+          "name": "row-gap-lg-4",
+          "description": "Grid Row: row-gap-lg-4"
+        },
+        {
+          "name": "row-gap-lg-5",
+          "description": "Grid Row: row-gap-lg-5"
+        },
+        {
+          "name": "row-gap-md-0",
+          "description": "Grid Row: row-gap-md-0"
+        },
+        {
+          "name": "row-gap-md-1",
+          "description": "Grid Row: row-gap-md-1"
+        },
+        {
+          "name": "row-gap-md-2",
+          "description": "Grid Row: row-gap-md-2"
+        },
+        {
+          "name": "row-gap-md-3",
+          "description": "Grid Row: row-gap-md-3"
+        },
+        {
+          "name": "row-gap-md-4",
+          "description": "Grid Row: row-gap-md-4"
+        },
+        {
+          "name": "row-gap-md-5",
+          "description": "Grid Row: row-gap-md-5"
+        },
+        {
+          "name": "row-gap-sm-0",
+          "description": "Grid Row: row-gap-sm-0"
+        },
+        {
+          "name": "row-gap-sm-1",
+          "description": "Grid Row: row-gap-sm-1"
+        },
+        {
+          "name": "row-gap-sm-2",
+          "description": "Grid Row: row-gap-sm-2"
+        },
+        {
+          "name": "row-gap-sm-3",
+          "description": "Grid Row: row-gap-sm-3"
+        },
+        {
+          "name": "row-gap-sm-4",
+          "description": "Grid Row: row-gap-sm-4"
+        },
+        {
+          "name": "row-gap-sm-5",
+          "description": "Grid Row: row-gap-sm-5"
+        },
+        {
+          "name": "row-gap-xl-0",
+          "description": "Grid Row: row-gap-xl-0"
+        },
+        {
+          "name": "row-gap-xl-1",
+          "description": "Grid Row: row-gap-xl-1"
+        },
+        {
+          "name": "row-gap-xl-2",
+          "description": "Grid Row: row-gap-xl-2"
+        },
+        {
+          "name": "row-gap-xl-3",
+          "description": "Grid Row: row-gap-xl-3"
+        },
+        {
+          "name": "row-gap-xl-4",
+          "description": "Grid Row: row-gap-xl-4"
+        },
+        {
+          "name": "row-gap-xl-5",
+          "description": "Grid Row: row-gap-xl-5"
+        },
+        {
+          "name": "row-gap-xxl-0",
+          "description": "Grid Row: row-gap-xxl-0"
+        },
+        {
+          "name": "row-gap-xxl-1",
+          "description": "Grid Row: row-gap-xxl-1"
+        },
+        {
+          "name": "row-gap-xxl-2",
+          "description": "Grid Row: row-gap-xxl-2"
+        },
+        {
+          "name": "row-gap-xxl-3",
+          "description": "Grid Row: row-gap-xxl-3"
+        },
+        {
+          "name": "row-gap-xxl-4",
+          "description": "Grid Row: row-gap-xxl-4"
+        },
+        {
+          "name": "row-gap-xxl-5",
+          "description": "Grid Row: row-gap-xxl-5"
+        },
+        {
+          "name": "bg-black",
+          "description": "Background: bg-black"
+        },
+        {
+          "name": "bg-body",
+          "description": "Background: bg-body"
+        },
+        {
+          "name": "bg-body-secondary",
+          "description": "Background: bg-body-secondary"
+        },
+        {
+          "name": "bg-body-tertiary",
+          "description": "Background: bg-body-tertiary"
+        },
+        {
+          "name": "bg-danger",
+          "description": "Background: bg-danger"
+        },
+        {
+          "name": "bg-danger-subtle",
+          "description": "Background: bg-danger-subtle"
+        },
+        {
+          "name": "bg-dark",
+          "description": "Background: bg-dark"
+        },
+        {
+          "name": "bg-dark-subtle",
+          "description": "Background: bg-dark-subtle"
+        },
+        {
+          "name": "bg-gradient",
+          "description": "Background: bg-gradient"
+        },
+        {
+          "name": "bg-info",
+          "description": "Background: bg-info"
+        },
+        {
+          "name": "bg-info-subtle",
+          "description": "Background: bg-info-subtle"
+        },
+        {
+          "name": "bg-light",
+          "description": "Background: bg-light"
+        },
+        {
+          "name": "bg-light-subtle",
+          "description": "Background: bg-light-subtle"
+        },
+        {
+          "name": "bg-opacity-10",
+          "description": "Background: bg-opacity-10"
+        },
+        {
+          "name": "bg-opacity-100",
+          "description": "Background: bg-opacity-100"
+        },
+        {
+          "name": "bg-opacity-25",
+          "description": "Background: bg-opacity-25"
+        },
+        {
+          "name": "bg-opacity-50",
+          "description": "Background: bg-opacity-50"
+        },
+        {
+          "name": "bg-opacity-75",
+          "description": "Background: bg-opacity-75"
+        },
+        {
+          "name": "bg-primary",
+          "description": "Background: bg-primary"
+        },
+        {
+          "name": "bg-primary-subtle",
+          "description": "Background: bg-primary-subtle"
+        },
+        {
+          "name": "bg-secondary",
+          "description": "Background: bg-secondary"
+        },
+        {
+          "name": "bg-secondary-subtle",
+          "description": "Background: bg-secondary-subtle"
+        },
+        {
+          "name": "bg-success",
+          "description": "Background: bg-success"
+        },
+        {
+          "name": "bg-success-subtle",
+          "description": "Background: bg-success-subtle"
+        },
+        {
+          "name": "bg-transparent",
+          "description": "Background: bg-transparent"
+        },
+        {
+          "name": "bg-warning",
+          "description": "Background: bg-warning"
+        },
+        {
+          "name": "bg-warning-subtle",
+          "description": "Background: bg-warning-subtle"
+        },
+        {
+          "name": "bg-white",
+          "description": "Background: bg-white"
+        },
+        {
+          "name": "border-0",
+          "description": "Border: border-0"
+        },
+        {
+          "name": "border-1",
+          "description": "Border: border-1"
+        },
+        {
+          "name": "border-2",
+          "description": "Border: border-2"
+        },
+        {
+          "name": "border-3",
+          "description": "Border: border-3"
+        },
+        {
+          "name": "border-4",
+          "description": "Border: border-4"
+        },
+        {
+          "name": "border-5",
+          "description": "Border: border-5"
+        },
+        {
+          "name": "border-black",
+          "description": "Border: border-black"
+        },
+        {
+          "name": "border-bottom",
+          "description": "Border: border-bottom"
+        },
+        {
+          "name": "border-bottom-0",
+          "description": "Border: border-bottom-0"
+        },
+        {
+          "name": "border-danger",
+          "description": "Border: border-danger"
+        },
+        {
+          "name": "border-danger-subtle",
+          "description": "Border: border-danger-subtle"
+        },
+        {
+          "name": "border-dark",
+          "description": "Border: border-dark"
+        },
+        {
+          "name": "border-dark-subtle",
+          "description": "Border: border-dark-subtle"
+        },
+        {
+          "name": "border-end",
+          "description": "Border: border-end"
+        },
+        {
+          "name": "border-end-0",
+          "description": "Border: border-end-0"
+        },
+        {
+          "name": "border-info",
+          "description": "Border: border-info"
+        },
+        {
+          "name": "border-info-subtle",
+          "description": "Border: border-info-subtle"
+        },
+        {
+          "name": "border-light",
+          "description": "Border: border-light"
+        },
+        {
+          "name": "border-light-subtle",
+          "description": "Border: border-light-subtle"
+        },
+        {
+          "name": "border-opacity-10",
+          "description": "Border: border-opacity-10"
+        },
+        {
+          "name": "border-opacity-100",
+          "description": "Border: border-opacity-100"
+        },
+        {
+          "name": "border-opacity-25",
+          "description": "Border: border-opacity-25"
+        },
+        {
+          "name": "border-opacity-50",
+          "description": "Border: border-opacity-50"
+        },
+        {
+          "name": "border-opacity-75",
+          "description": "Border: border-opacity-75"
+        },
+        {
+          "name": "border-primary",
+          "description": "Border: border-primary"
+        },
+        {
+          "name": "border-primary-subtle",
+          "description": "Border: border-primary-subtle"
+        },
+        {
+          "name": "border-secondary",
+          "description": "Border: border-secondary"
+        },
+        {
+          "name": "border-secondary-subtle",
+          "description": "Border: border-secondary-subtle"
+        },
+        {
+          "name": "border-start",
+          "description": "Border: border-start"
+        },
+        {
+          "name": "border-start-0",
+          "description": "Border: border-start-0"
+        },
+        {
+          "name": "border-success",
+          "description": "Border: border-success"
+        },
+        {
+          "name": "border-success-subtle",
+          "description": "Border: border-success-subtle"
+        },
+        {
+          "name": "border-top",
+          "description": "Border: border-top"
+        },
+        {
+          "name": "border-top-0",
+          "description": "Border: border-top-0"
+        },
+        {
+          "name": "border-warning",
+          "description": "Border: border-warning"
+        },
+        {
+          "name": "border-warning-subtle",
+          "description": "Border: border-warning-subtle"
+        },
+        {
+          "name": "border-white",
+          "description": "Border: border-white"
+        },
+        {
+          "name": "link-body-emphasis",
+          "description": "link-body-emphasis"
+        },
+        {
+          "name": "link-danger",
+          "description": "link-danger"
+        },
+        {
+          "name": "link-dark",
+          "description": "link-dark"
+        },
+        {
+          "name": "link-info",
+          "description": "link-info"
+        },
+        {
+          "name": "link-light",
+          "description": "link-light"
+        },
+        {
+          "name": "link-offset-1",
+          "description": "link-offset-1"
+        },
+        {
+          "name": "link-offset-1-hover",
+          "description": "link-offset-1-hover"
+        },
+        {
+          "name": "link-offset-2",
+          "description": "link-offset-2"
+        },
+        {
+          "name": "link-offset-2-hover",
+          "description": "link-offset-2-hover"
+        },
+        {
+          "name": "link-offset-3",
+          "description": "link-offset-3"
+        },
+        {
+          "name": "link-offset-3-hover",
+          "description": "link-offset-3-hover"
+        },
+        {
+          "name": "link-opacity-10",
+          "description": "link-opacity-10"
+        },
+        {
+          "name": "link-opacity-10-hover",
+          "description": "link-opacity-10-hover"
+        },
+        {
+          "name": "link-opacity-100",
+          "description": "link-opacity-100"
+        },
+        {
+          "name": "link-opacity-100-hover",
+          "description": "link-opacity-100-hover"
+        },
+        {
+          "name": "link-opacity-25",
+          "description": "link-opacity-25"
+        },
+        {
+          "name": "link-opacity-25-hover",
+          "description": "link-opacity-25-hover"
+        },
+        {
+          "name": "link-opacity-50",
+          "description": "link-opacity-50"
+        },
+        {
+          "name": "link-opacity-50-hover",
+          "description": "link-opacity-50-hover"
+        },
+        {
+          "name": "link-opacity-75",
+          "description": "link-opacity-75"
+        },
+        {
+          "name": "link-opacity-75-hover",
+          "description": "link-opacity-75-hover"
+        },
+        {
+          "name": "link-primary",
+          "description": "link-primary"
+        },
+        {
+          "name": "link-secondary",
+          "description": "link-secondary"
+        },
+        {
+          "name": "link-success",
+          "description": "link-success"
+        },
+        {
+          "name": "link-underline",
+          "description": "link-underline"
+        },
+        {
+          "name": "link-underline-danger",
+          "description": "link-underline-danger"
+        },
+        {
+          "name": "link-underline-dark",
+          "description": "link-underline-dark"
+        },
+        {
+          "name": "link-underline-info",
+          "description": "link-underline-info"
+        },
+        {
+          "name": "link-underline-light",
+          "description": "link-underline-light"
+        },
+        {
+          "name": "link-underline-opacity-0",
+          "description": "link-underline-opacity-0"
+        },
+        {
+          "name": "link-underline-opacity-0-hover",
+          "description": "link-underline-opacity-0-hover"
+        },
+        {
+          "name": "link-underline-opacity-10",
+          "description": "link-underline-opacity-10"
+        },
+        {
+          "name": "link-underline-opacity-10-hover",
+          "description": "link-underline-opacity-10-hover"
+        },
+        {
+          "name": "link-underline-opacity-100",
+          "description": "link-underline-opacity-100"
+        },
+        {
+          "name": "link-underline-opacity-100-hover",
+          "description": "link-underline-opacity-100-hover"
+        },
+        {
+          "name": "font-monospace",
+          "description": "font-monospace"
+        },
+        {
+          "name": "fs-1",
+          "description": "Font Size: fs-1"
+        },
+        {
+          "name": "fs-2",
+          "description": "Font Size: fs-2"
+        },
+        {
+          "name": "fs-3",
+          "description": "Font Size: fs-3"
+        },
+        {
+          "name": "fs-4",
+          "description": "Font Size: fs-4"
+        },
+        {
+          "name": "fs-5",
+          "description": "Font Size: fs-5"
+        },
+        {
+          "name": "fs-6",
+          "description": "Font Size: fs-6"
+        },
+        {
+          "name": "fw-bold",
+          "description": "Font Weight: fw-bold"
+        },
+        {
+          "name": "fw-bolder",
+          "description": "Font Weight: fw-bolder"
+        },
+        {
+          "name": "fw-light",
+          "description": "Font Weight: fw-light"
+        },
+        {
+          "name": "fw-lighter",
+          "description": "Font Weight: fw-lighter"
+        },
+        {
+          "name": "fw-medium",
+          "description": "Font Weight: fw-medium"
+        },
+        {
+          "name": "fw-normal",
+          "description": "Font Weight: fw-normal"
+        },
+        {
+          "name": "fw-semibold",
+          "description": "Font Weight: fw-semibold"
+        },
+        {
+          "name": "lh-1",
+          "description": "Line Height: lh-1"
+        },
+        {
+          "name": "lh-base",
+          "description": "Line Height: lh-base"
+        },
+        {
+          "name": "lh-lg",
+          "description": "Line Height: lh-lg"
+        },
+        {
+          "name": "lh-sm",
+          "description": "Line Height: lh-sm"
+        },
+        {
+          "name": "accordion",
+          "description": "Bootstrap Component: accordion"
+        },
+        {
+          "name": "accordion-body",
+          "description": "Bootstrap Component: accordion-body"
+        },
+        {
+          "name": "accordion-button",
+          "description": "Bootstrap Component: accordion-button"
+        },
+        {
+          "name": "accordion-collapse",
+          "description": "Bootstrap Component: accordion-collapse"
+        },
+        {
+          "name": "accordion-flush",
+          "description": "Bootstrap Component: accordion-flush"
+        },
+        {
+          "name": "accordion-header",
+          "description": "Bootstrap Component: accordion-header"
+        },
+        {
+          "name": "accordion-item",
+          "description": "Bootstrap Component: accordion-item"
+        },
+        {
+          "name": "alert",
+          "description": "Bootstrap Component: alert"
+        },
+        {
+          "name": "alert-danger",
+          "description": "Bootstrap Component: alert-danger"
+        },
+        {
+          "name": "alert-dark",
+          "description": "Bootstrap Component: alert-dark"
+        },
+        {
+          "name": "alert-dismissible",
+          "description": "Bootstrap Component: alert-dismissible"
+        },
+        {
+          "name": "alert-heading",
+          "description": "Bootstrap Component: alert-heading"
+        },
+        {
+          "name": "alert-info",
+          "description": "Bootstrap Component: alert-info"
+        },
+        {
+          "name": "alert-light",
+          "description": "Bootstrap Component: alert-light"
+        },
+        {
+          "name": "alert-link",
+          "description": "Bootstrap Component: alert-link"
+        },
+        {
+          "name": "alert-primary",
+          "description": "Bootstrap Component: alert-primary"
+        },
+        {
+          "name": "alert-secondary",
+          "description": "Bootstrap Component: alert-secondary"
+        },
+        {
+          "name": "alert-success",
+          "description": "Bootstrap Component: alert-success"
+        },
+        {
+          "name": "alert-warning",
+          "description": "Bootstrap Component: alert-warning"
+        },
+        {
+          "name": "badge",
+          "description": "Bootstrap Component: badge"
+        },
+        {
+          "name": "breadcrumb",
+          "description": "Bootstrap Component: breadcrumb"
+        },
+        {
+          "name": "breadcrumb-item",
+          "description": "Bootstrap Component: breadcrumb-item"
+        },
+        {
+          "name": "btn",
+          "description": "Bootstrap Component: btn"
+        },
+        {
+          "name": "btn-check",
+          "description": "Bootstrap Component: btn-check"
+        },
+        {
+          "name": "btn-close",
+          "description": "Bootstrap Component: btn-close"
+        },
+        {
+          "name": "btn-close-white",
+          "description": "Bootstrap Component: btn-close-white"
+        },
+        {
+          "name": "btn-danger",
+          "description": "Bootstrap Component: btn-danger"
+        },
+        {
+          "name": "btn-dark",
+          "description": "Bootstrap Component: btn-dark"
+        },
+        {
+          "name": "btn-group",
+          "description": "Bootstrap Component: btn-group"
+        },
+        {
+          "name": "btn-group-lg",
+          "description": "Bootstrap Component: btn-group-lg"
+        },
+        {
+          "name": "btn-group-sm",
+          "description": "Bootstrap Component: btn-group-sm"
+        },
+        {
+          "name": "btn-group-vertical",
+          "description": "Bootstrap Component: btn-group-vertical"
+        },
+        {
+          "name": "btn-info",
+          "description": "Bootstrap Component: btn-info"
+        },
+        {
+          "name": "btn-lg",
+          "description": "Bootstrap Component: btn-lg"
+        },
+        {
+          "name": "btn-light",
+          "description": "Bootstrap Component: btn-light"
+        },
+        {
+          "name": "btn-link",
+          "description": "Bootstrap Component: btn-link"
+        },
+        {
+          "name": "btn-outline-danger",
+          "description": "Bootstrap Component: btn-outline-danger"
+        },
+        {
+          "name": "btn-outline-dark",
+          "description": "Bootstrap Component: btn-outline-dark"
+        },
+        {
+          "name": "btn-outline-info",
+          "description": "Bootstrap Component: btn-outline-info"
+        },
+        {
+          "name": "btn-outline-light",
+          "description": "Bootstrap Component: btn-outline-light"
+        },
+        {
+          "name": "btn-outline-primary",
+          "description": "Bootstrap Component: btn-outline-primary"
+        },
+        {
+          "name": "btn-outline-secondary",
+          "description": "Bootstrap Component: btn-outline-secondary"
+        },
+        {
+          "name": "btn-outline-success",
+          "description": "Bootstrap Component: btn-outline-success"
+        },
+        {
+          "name": "btn-outline-warning",
+          "description": "Bootstrap Component: btn-outline-warning"
+        },
+        {
+          "name": "btn-primary",
+          "description": "Bootstrap Component: btn-primary"
+        },
+        {
+          "name": "btn-secondary",
+          "description": "Bootstrap Component: btn-secondary"
+        },
+        {
+          "name": "btn-sm",
+          "description": "Bootstrap Component: btn-sm"
+        },
+        {
+          "name": "btn-success",
+          "description": "Bootstrap Component: btn-success"
+        },
+        {
+          "name": "btn-toolbar",
+          "description": "Bootstrap Component: btn-toolbar"
+        },
+        {
+          "name": "btn-warning",
+          "description": "Bootstrap Component: btn-warning"
+        },
+        {
+          "name": "card",
+          "description": "Bootstrap Component: card"
+        },
+        {
+          "name": "card-body",
+          "description": "Bootstrap Component: card-body"
+        },
+        {
+          "name": "card-footer",
+          "description": "Bootstrap Component: card-footer"
+        },
+        {
+          "name": "card-group",
+          "description": "Bootstrap Component: card-group"
+        },
+        {
+          "name": "card-header",
+          "description": "Bootstrap Component: card-header"
+        },
+        {
+          "name": "card-header-pills",
+          "description": "Bootstrap Component: card-header-pills"
+        },
+        {
+          "name": "card-header-tabs",
+          "description": "Bootstrap Component: card-header-tabs"
+        },
+        {
+          "name": "card-img",
+          "description": "Bootstrap Component: card-img"
+        },
+        {
+          "name": "card-img-bottom",
+          "description": "Bootstrap Component: card-img-bottom"
+        },
+        {
+          "name": "card-img-overlay",
+          "description": "Bootstrap Component: card-img-overlay"
+        },
+        {
+          "name": "card-img-top",
+          "description": "Bootstrap Component: card-img-top"
+        },
+        {
+          "name": "card-link",
+          "description": "Bootstrap Component: card-link"
+        },
+        {
+          "name": "card-subtitle",
+          "description": "Bootstrap Component: card-subtitle"
+        },
+        {
+          "name": "card-text",
+          "description": "Bootstrap Component: card-text"
+        },
+        {
+          "name": "card-title",
+          "description": "Bootstrap Component: card-title"
+        },
+        {
+          "name": "carousel",
+          "description": "Bootstrap Component: carousel"
+        },
+        {
+          "name": "carousel-caption",
+          "description": "Bootstrap Component: carousel-caption"
+        },
+        {
+          "name": "carousel-control-next",
+          "description": "Bootstrap Component: carousel-control-next"
+        },
+        {
+          "name": "carousel-control-next-icon",
+          "description": "Bootstrap Component: carousel-control-next-icon"
+        },
+        {
+          "name": "carousel-control-prev",
+          "description": "Bootstrap Component: carousel-control-prev"
+        },
+        {
+          "name": "carousel-control-prev-icon",
+          "description": "Bootstrap Component: carousel-control-prev-icon"
+        },
+        {
+          "name": "carousel-dark",
+          "description": "Bootstrap Component: carousel-dark"
+        },
+        {
+          "name": "carousel-fade",
+          "description": "Bootstrap Component: carousel-fade"
+        },
+        {
+          "name": "carousel-indicators",
+          "description": "Bootstrap Component: carousel-indicators"
+        },
+        {
+          "name": "carousel-inner",
+          "description": "Bootstrap Component: carousel-inner"
+        },
+        {
+          "name": "carousel-item",
+          "description": "Bootstrap Component: carousel-item"
+        },
+        {
+          "name": "carousel-item-end",
+          "description": "Bootstrap Component: carousel-item-end"
+        },
+        {
+          "name": "carousel-item-next",
+          "description": "Bootstrap Component: carousel-item-next"
+        },
+        {
+          "name": "carousel-item-prev",
+          "description": "Bootstrap Component: carousel-item-prev"
+        },
+        {
+          "name": "carousel-item-start",
+          "description": "Bootstrap Component: carousel-item-start"
+        },
+        {
+          "name": "dropdown",
+          "description": "Bootstrap Component: dropdown"
+        },
+        {
+          "name": "dropdown-center",
+          "description": "Bootstrap Component: dropdown-center"
+        },
+        {
+          "name": "dropdown-divider",
+          "description": "Bootstrap Component: dropdown-divider"
+        },
+        {
+          "name": "dropdown-header",
+          "description": "Bootstrap Component: dropdown-header"
+        },
+        {
+          "name": "dropdown-item",
+          "description": "Bootstrap Component: dropdown-item"
+        },
+        {
+          "name": "dropdown-item-text",
+          "description": "Bootstrap Component: dropdown-item-text"
+        },
+        {
+          "name": "dropdown-menu",
+          "description": "Bootstrap Component: dropdown-menu"
+        },
+        {
+          "name": "dropdown-menu-dark",
+          "description": "Bootstrap Component: dropdown-menu-dark"
+        },
+        {
+          "name": "dropdown-menu-end",
+          "description": "Bootstrap Component: dropdown-menu-end"
+        },
+        {
+          "name": "dropdown-menu-lg-end",
+          "description": "Bootstrap Component: dropdown-menu-lg-end"
+        },
+        {
+          "name": "dropdown-menu-lg-start",
+          "description": "Bootstrap Component: dropdown-menu-lg-start"
+        },
+        {
+          "name": "dropdown-menu-md-end",
+          "description": "Bootstrap Component: dropdown-menu-md-end"
+        },
+        {
+          "name": "dropdown-menu-md-start",
+          "description": "Bootstrap Component: dropdown-menu-md-start"
+        },
+        {
+          "name": "dropdown-menu-sm-end",
+          "description": "Bootstrap Component: dropdown-menu-sm-end"
+        },
+        {
+          "name": "dropdown-menu-sm-start",
+          "description": "Bootstrap Component: dropdown-menu-sm-start"
+        },
+        {
+          "name": "dropdown-menu-start",
+          "description": "Bootstrap Component: dropdown-menu-start"
+        },
+        {
+          "name": "dropdown-menu-xl-end",
+          "description": "Bootstrap Component: dropdown-menu-xl-end"
+        },
+        {
+          "name": "dropdown-menu-xl-start",
+          "description": "Bootstrap Component: dropdown-menu-xl-start"
+        },
+        {
+          "name": "dropdown-menu-xxl-end",
+          "description": "Bootstrap Component: dropdown-menu-xxl-end"
+        },
+        {
+          "name": "dropdown-menu-xxl-start",
+          "description": "Bootstrap Component: dropdown-menu-xxl-start"
+        },
+        {
+          "name": "dropdown-toggle",
+          "description": "Bootstrap Component: dropdown-toggle"
+        },
+        {
+          "name": "dropdown-toggle-split",
+          "description": "Bootstrap Component: dropdown-toggle-split"
+        },
+        {
+          "name": "form-check",
+          "description": "Bootstrap Component: form-check"
+        },
+        {
+          "name": "form-check-inline",
+          "description": "Bootstrap Component: form-check-inline"
+        },
+        {
+          "name": "form-check-input",
+          "description": "Bootstrap Component: form-check-input"
+        },
+        {
+          "name": "form-check-label",
+          "description": "Bootstrap Component: form-check-label"
+        },
+        {
+          "name": "form-check-reverse",
+          "description": "Bootstrap Component: form-check-reverse"
+        },
+        {
+          "name": "form-control",
+          "description": "Bootstrap Component: form-control"
+        },
+        {
+          "name": "form-control-color",
+          "description": "Bootstrap Component: form-control-color"
+        },
+        {
+          "name": "form-control-lg",
+          "description": "Bootstrap Component: form-control-lg"
+        },
+        {
+          "name": "form-control-plaintext",
+          "description": "Bootstrap Component: form-control-plaintext"
+        },
+        {
+          "name": "form-control-sm",
+          "description": "Bootstrap Component: form-control-sm"
+        },
+        {
+          "name": "form-floating",
+          "description": "Bootstrap Component: form-floating"
+        },
+        {
+          "name": "form-label",
+          "description": "Bootstrap Component: form-label"
+        },
+        {
+          "name": "form-range",
+          "description": "Bootstrap Component: form-range"
+        },
+        {
+          "name": "form-select",
+          "description": "Bootstrap Component: form-select"
+        },
+        {
+          "name": "form-select-lg",
+          "description": "Bootstrap Component: form-select-lg"
+        },
+        {
+          "name": "form-select-sm",
+          "description": "Bootstrap Component: form-select-sm"
+        },
+        {
+          "name": "form-switch",
+          "description": "Bootstrap Component: form-switch"
+        },
+        {
+          "name": "form-text",
+          "description": "Bootstrap Component: form-text"
+        },
+        {
+          "name": "list-group",
+          "description": "Bootstrap Component: list-group"
+        },
+        {
+          "name": "list-group-flush",
+          "description": "Bootstrap Component: list-group-flush"
+        },
+        {
+          "name": "list-group-horizontal",
+          "description": "Bootstrap Component: list-group-horizontal"
+        },
+        {
+          "name": "list-group-horizontal-lg",
+          "description": "Bootstrap Component: list-group-horizontal-lg"
+        },
+        {
+          "name": "list-group-horizontal-md",
+          "description": "Bootstrap Component: list-group-horizontal-md"
+        },
+        {
+          "name": "list-group-horizontal-sm",
+          "description": "Bootstrap Component: list-group-horizontal-sm"
+        },
+        {
+          "name": "list-group-horizontal-xl",
+          "description": "Bootstrap Component: list-group-horizontal-xl"
+        },
+        {
+          "name": "list-group-horizontal-xxl",
+          "description": "Bootstrap Component: list-group-horizontal-xxl"
+        },
+        {
+          "name": "list-group-item",
+          "description": "Bootstrap Component: list-group-item"
+        },
+        {
+          "name": "list-group-item-action",
+          "description": "Bootstrap Component: list-group-item-action"
+        },
+        {
+          "name": "list-group-item-danger",
+          "description": "Bootstrap Component: list-group-item-danger"
+        },
+        {
+          "name": "list-group-item-dark",
+          "description": "Bootstrap Component: list-group-item-dark"
+        },
+        {
+          "name": "list-group-item-info",
+          "description": "Bootstrap Component: list-group-item-info"
+        },
+        {
+          "name": "list-group-item-light",
+          "description": "Bootstrap Component: list-group-item-light"
+        },
+        {
+          "name": "list-group-item-primary",
+          "description": "Bootstrap Component: list-group-item-primary"
+        },
+        {
+          "name": "list-group-item-secondary",
+          "description": "Bootstrap Component: list-group-item-secondary"
+        },
+        {
+          "name": "list-group-item-success",
+          "description": "Bootstrap Component: list-group-item-success"
+        },
+        {
+          "name": "list-group-item-warning",
+          "description": "Bootstrap Component: list-group-item-warning"
+        },
+        {
+          "name": "list-group-numbered",
+          "description": "Bootstrap Component: list-group-numbered"
+        },
+        {
+          "name": "modal",
+          "description": "Bootstrap Component: modal"
+        },
+        {
+          "name": "modal-backdrop",
+          "description": "Bootstrap Component: modal-backdrop"
+        },
+        {
+          "name": "modal-body",
+          "description": "Bootstrap Component: modal-body"
+        },
+        {
+          "name": "modal-content",
+          "description": "Bootstrap Component: modal-content"
+        },
+        {
+          "name": "modal-dialog",
+          "description": "Bootstrap Component: modal-dialog"
+        },
+        {
+          "name": "modal-dialog-centered",
+          "description": "Bootstrap Component: modal-dialog-centered"
+        },
+        {
+          "name": "modal-dialog-scrollable",
+          "description": "Bootstrap Component: modal-dialog-scrollable"
+        },
+        {
+          "name": "modal-footer",
+          "description": "Bootstrap Component: modal-footer"
+        },
+        {
+          "name": "modal-fullscreen",
+          "description": "Bootstrap Component: modal-fullscreen"
+        },
+        {
+          "name": "modal-fullscreen-lg-down",
+          "description": "Bootstrap Component: modal-fullscreen-lg-down"
+        },
+        {
+          "name": "modal-fullscreen-md-down",
+          "description": "Bootstrap Component: modal-fullscreen-md-down"
+        },
+        {
+          "name": "modal-fullscreen-sm-down",
+          "description": "Bootstrap Component: modal-fullscreen-sm-down"
+        },
+        {
+          "name": "modal-fullscreen-xl-down",
+          "description": "Bootstrap Component: modal-fullscreen-xl-down"
+        },
+        {
+          "name": "modal-fullscreen-xxl-down",
+          "description": "Bootstrap Component: modal-fullscreen-xxl-down"
+        },
+        {
+          "name": "modal-header",
+          "description": "Bootstrap Component: modal-header"
+        },
+        {
+          "name": "modal-lg",
+          "description": "Bootstrap Component: modal-lg"
+        },
+        {
+          "name": "modal-sm",
+          "description": "Bootstrap Component: modal-sm"
+        },
+        {
+          "name": "modal-static",
+          "description": "Bootstrap Component: modal-static"
+        },
+        {
+          "name": "modal-title",
+          "description": "Bootstrap Component: modal-title"
+        },
+        {
+          "name": "modal-xl",
+          "description": "Bootstrap Component: modal-xl"
+        },
+        {
+          "name": "nav",
+          "description": "Bootstrap Component: nav"
+        },
+        {
+          "name": "nav-fill",
+          "description": "Bootstrap Component: nav-fill"
+        },
+        {
+          "name": "nav-item",
+          "description": "Bootstrap Component: nav-item"
+        },
+        {
+          "name": "nav-justified",
+          "description": "Bootstrap Component: nav-justified"
+        },
+        {
+          "name": "nav-link",
+          "description": "Bootstrap Component: nav-link"
+        },
+        {
+          "name": "nav-pills",
+          "description": "Bootstrap Component: nav-pills"
+        },
+        {
+          "name": "nav-tabs",
+          "description": "Bootstrap Component: nav-tabs"
+        },
+        {
+          "name": "nav-underline",
+          "description": "Bootstrap Component: nav-underline"
+        },
+        {
+          "name": "navbar",
+          "description": "Bootstrap Component: navbar"
+        },
+        {
+          "name": "navbar-brand",
+          "description": "Bootstrap Component: navbar-brand"
+        },
+        {
+          "name": "navbar-collapse",
+          "description": "Bootstrap Component: navbar-collapse"
+        },
+        {
+          "name": "navbar-dark",
+          "description": "Bootstrap Component: navbar-dark"
+        },
+        {
+          "name": "navbar-expand",
+          "description": "Bootstrap Component: navbar-expand"
+        },
+        {
+          "name": "navbar-expand-lg",
+          "description": "Bootstrap Component: navbar-expand-lg"
+        },
+        {
+          "name": "navbar-expand-md",
+          "description": "Bootstrap Component: navbar-expand-md"
+        },
+        {
+          "name": "navbar-expand-sm",
+          "description": "Bootstrap Component: navbar-expand-sm"
+        },
+        {
+          "name": "navbar-expand-xl",
+          "description": "Bootstrap Component: navbar-expand-xl"
+        },
+        {
+          "name": "navbar-expand-xxl",
+          "description": "Bootstrap Component: navbar-expand-xxl"
+        },
+        {
+          "name": "navbar-nav",
+          "description": "Bootstrap Component: navbar-nav"
+        },
+        {
+          "name": "navbar-nav-scroll",
+          "description": "Bootstrap Component: navbar-nav-scroll"
+        },
+        {
+          "name": "navbar-text",
+          "description": "Bootstrap Component: navbar-text"
+        },
+        {
+          "name": "navbar-toggler",
+          "description": "Bootstrap Component: navbar-toggler"
+        },
+        {
+          "name": "navbar-toggler-icon",
+          "description": "Bootstrap Component: navbar-toggler-icon"
+        },
+        {
+          "name": "pagination",
+          "description": "Bootstrap Component: pagination"
+        },
+        {
+          "name": "pagination-lg",
+          "description": "Bootstrap Component: pagination-lg"
+        },
+        {
+          "name": "pagination-sm",
+          "description": "Bootstrap Component: pagination-sm"
+        },
+        {
+          "name": "progress",
+          "description": "Bootstrap Component: progress"
+        },
+        {
+          "name": "progress-bar",
+          "description": "Bootstrap Component: progress-bar"
+        },
+        {
+          "name": "progress-bar-animated",
+          "description": "Bootstrap Component: progress-bar-animated"
+        },
+        {
+          "name": "progress-bar-striped",
+          "description": "Bootstrap Component: progress-bar-striped"
+        },
+        {
+          "name": "progress-stacked",
+          "description": "Bootstrap Component: progress-stacked"
+        },
+        {
+          "name": "spinner-border",
+          "description": "Bootstrap Component: spinner-border"
+        },
+        {
+          "name": "spinner-border-sm",
+          "description": "Bootstrap Component: spinner-border-sm"
+        },
+        {
+          "name": "spinner-grow",
+          "description": "Bootstrap Component: spinner-grow"
+        },
+        {
+          "name": "spinner-grow-sm",
+          "description": "Bootstrap Component: spinner-grow-sm"
+        },
+        {
+          "name": "table",
+          "description": "Bootstrap Component: table"
+        },
+        {
+          "name": "table-active",
+          "description": "Bootstrap Component: table-active"
+        },
+        {
+          "name": "table-bordered",
+          "description": "Bootstrap Component: table-bordered"
+        },
+        {
+          "name": "table-borderless",
+          "description": "Bootstrap Component: table-borderless"
+        },
+        {
+          "name": "table-danger",
+          "description": "Bootstrap Component: table-danger"
+        },
+        {
+          "name": "table-dark",
+          "description": "Bootstrap Component: table-dark"
+        },
+        {
+          "name": "bottom-0",
+          "description": "Position Offset: bottom-0"
+        },
+        {
+          "name": "bottom-100",
+          "description": "Position Offset: bottom-100"
+        },
+        {
+          "name": "bottom-50",
+          "description": "Position Offset: bottom-50"
+        },
+        {
+          "name": "end-0",
+          "description": "Position Offset: end-0"
+        },
+        {
+          "name": "end-100",
+          "description": "Position Offset: end-100"
+        },
+        {
+          "name": "end-50",
+          "description": "Position Offset: end-50"
+        },
+        {
+          "name": "float-end",
+          "description": "Float: float-end"
+        },
+        {
+          "name": "float-lg-end",
+          "description": "Float: float-lg-end"
+        },
+        {
+          "name": "float-lg-none",
+          "description": "Float: float-lg-none"
+        },
+        {
+          "name": "float-lg-start",
+          "description": "Float: float-lg-start"
+        },
+        {
+          "name": "float-md-end",
+          "description": "Float: float-md-end"
+        },
+        {
+          "name": "float-md-none",
+          "description": "Float: float-md-none"
+        },
+        {
+          "name": "float-md-start",
+          "description": "Float: float-md-start"
+        },
+        {
+          "name": "float-none",
+          "description": "Float: float-none"
+        },
+        {
+          "name": "float-sm-end",
+          "description": "Float: float-sm-end"
+        },
+        {
+          "name": "float-sm-none",
+          "description": "Float: float-sm-none"
+        },
+        {
+          "name": "float-sm-start",
+          "description": "Float: float-sm-start"
+        },
+        {
+          "name": "float-start",
+          "description": "Float: float-start"
+        },
+        {
+          "name": "float-xl-end",
+          "description": "Float: float-xl-end"
+        },
+        {
+          "name": "float-xl-none",
+          "description": "Float: float-xl-none"
+        },
+        {
+          "name": "float-xl-start",
+          "description": "Float: float-xl-start"
+        },
+        {
+          "name": "float-xxl-end",
+          "description": "Float: float-xxl-end"
+        },
+        {
+          "name": "float-xxl-none",
+          "description": "Float: float-xxl-none"
+        },
+        {
+          "name": "float-xxl-start",
+          "description": "Float: float-xxl-start"
+        },
+        {
+          "name": "h-100",
+          "description": "Sizing: h-100"
+        },
+        {
+          "name": "h-25",
+          "description": "Sizing: h-25"
+        },
+        {
+          "name": "h-50",
+          "description": "Sizing: h-50"
+        },
+        {
+          "name": "h-75",
+          "description": "Sizing: h-75"
+        },
+        {
+          "name": "h-auto",
+          "description": "Sizing: h-auto"
+        },
+        {
+          "name": "invisible",
+          "description": "Visibility: invisible"
+        },
+        {
+          "name": "mh-100",
+          "description": "Sizing: mh-100"
+        },
+        {
+          "name": "min-vh-100",
+          "description": "Sizing: min-vh-100"
+        },
+        {
+          "name": "min-vw-100",
+          "description": "Sizing: min-vw-100"
+        },
+        {
+          "name": "mw-100",
+          "description": "Sizing: mw-100"
+        },
+        {
+          "name": "object-fit-contain",
+          "description": "Object Fit: object-fit-contain"
+        },
+        {
+          "name": "object-fit-cover",
+          "description": "Object Fit: object-fit-cover"
+        },
+        {
+          "name": "object-fit-fill",
+          "description": "Object Fit: object-fit-fill"
+        },
+        {
+          "name": "object-fit-lg-contain",
+          "description": "Object Fit: object-fit-lg-contain"
+        },
+        {
+          "name": "object-fit-lg-cover",
+          "description": "Object Fit: object-fit-lg-cover"
+        },
+        {
+          "name": "object-fit-lg-fill",
+          "description": "Object Fit: object-fit-lg-fill"
+        },
+        {
+          "name": "object-fit-lg-none",
+          "description": "Object Fit: object-fit-lg-none"
+        },
+        {
+          "name": "object-fit-lg-scale",
+          "description": "Object Fit: object-fit-lg-scale"
+        },
+        {
+          "name": "object-fit-md-contain",
+          "description": "Object Fit: object-fit-md-contain"
+        },
+        {
+          "name": "object-fit-md-cover",
+          "description": "Object Fit: object-fit-md-cover"
+        },
+        {
+          "name": "object-fit-md-fill",
+          "description": "Object Fit: object-fit-md-fill"
+        },
+        {
+          "name": "object-fit-md-none",
+          "description": "Object Fit: object-fit-md-none"
+        },
+        {
+          "name": "object-fit-md-scale",
+          "description": "Object Fit: object-fit-md-scale"
+        },
+        {
+          "name": "object-fit-none",
+          "description": "Object Fit: object-fit-none"
+        },
+        {
+          "name": "object-fit-scale",
+          "description": "Object Fit: object-fit-scale"
+        },
+        {
+          "name": "object-fit-sm-contain",
+          "description": "Object Fit: object-fit-sm-contain"
+        },
+        {
+          "name": "object-fit-sm-cover",
+          "description": "Object Fit: object-fit-sm-cover"
+        },
+        {
+          "name": "object-fit-sm-fill",
+          "description": "Object Fit: object-fit-sm-fill"
+        },
+        {
+          "name": "object-fit-sm-none",
+          "description": "Object Fit: object-fit-sm-none"
+        },
+        {
+          "name": "object-fit-sm-scale",
+          "description": "Object Fit: object-fit-sm-scale"
+        },
+        {
+          "name": "object-fit-xl-contain",
+          "description": "Object Fit: object-fit-xl-contain"
+        },
+        {
+          "name": "object-fit-xl-cover",
+          "description": "Object Fit: object-fit-xl-cover"
+        },
+        {
+          "name": "object-fit-xl-fill",
+          "description": "Object Fit: object-fit-xl-fill"
+        },
+        {
+          "name": "object-fit-xl-none",
+          "description": "Object Fit: object-fit-xl-none"
+        },
+        {
+          "name": "object-fit-xl-scale",
+          "description": "Object Fit: object-fit-xl-scale"
+        },
+        {
+          "name": "object-fit-xxl-contain",
+          "description": "Object Fit: object-fit-xxl-contain"
+        },
+        {
+          "name": "object-fit-xxl-cover",
+          "description": "Object Fit: object-fit-xxl-cover"
+        },
+        {
+          "name": "object-fit-xxl-fill",
+          "description": "Object Fit: object-fit-xxl-fill"
+        },
+        {
+          "name": "object-fit-xxl-none",
+          "description": "Object Fit: object-fit-xxl-none"
+        },
+        {
+          "name": "object-fit-xxl-scale",
+          "description": "Object Fit: object-fit-xxl-scale"
+        },
+        {
+          "name": "opacity-0",
+          "description": "Opacity: opacity-0"
+        },
+        {
+          "name": "opacity-100",
+          "description": "Opacity: opacity-100"
+        },
+        {
+          "name": "opacity-25",
+          "description": "Opacity: opacity-25"
+        },
+        {
+          "name": "opacity-50",
+          "description": "Opacity: opacity-50"
+        },
+        {
+          "name": "opacity-75",
+          "description": "Opacity: opacity-75"
+        },
+        {
+          "name": "overflow-auto",
+          "description": "Overflow: overflow-auto"
+        },
+        {
+          "name": "overflow-hidden",
+          "description": "Overflow: overflow-hidden"
+        },
+        {
+          "name": "overflow-scroll",
+          "description": "Overflow: overflow-scroll"
+        },
+        {
+          "name": "overflow-visible",
+          "description": "Overflow: overflow-visible"
+        },
+        {
+          "name": "overflow-x-auto",
+          "description": "Overflow: overflow-x-auto"
+        },
+        {
+          "name": "overflow-x-hidden",
+          "description": "Overflow: overflow-x-hidden"
+        },
+        {
+          "name": "overflow-x-scroll",
+          "description": "Overflow: overflow-x-scroll"
+        },
+        {
+          "name": "overflow-x-visible",
+          "description": "Overflow: overflow-x-visible"
+        },
+        {
+          "name": "overflow-y-auto",
+          "description": "Overflow: overflow-y-auto"
+        },
+        {
+          "name": "overflow-y-hidden",
+          "description": "Overflow: overflow-y-hidden"
+        },
+        {
+          "name": "overflow-y-scroll",
+          "description": "Overflow: overflow-y-scroll"
+        },
+        {
+          "name": "overflow-y-visible",
+          "description": "Overflow: overflow-y-visible"
+        },
+        {
+          "name": "pe-0",
+          "description": "Pointer Events: pe-0"
+        },
+        {
+          "name": "pe-1",
+          "description": "Pointer Events: pe-1"
+        },
+        {
+          "name": "pe-2",
+          "description": "Pointer Events: pe-2"
+        },
+        {
+          "name": "pe-3",
+          "description": "Pointer Events: pe-3"
+        },
+        {
+          "name": "pe-4",
+          "description": "Pointer Events: pe-4"
+        },
+        {
+          "name": "pe-5",
+          "description": "Pointer Events: pe-5"
+        },
+        {
+          "name": "pe-auto",
+          "description": "Pointer Events: pe-auto"
+        },
+        {
+          "name": "pe-lg-0",
+          "description": "Pointer Events: pe-lg-0"
+        },
+        {
+          "name": "pe-lg-1",
+          "description": "Pointer Events: pe-lg-1"
+        },
+        {
+          "name": "pe-lg-2",
+          "description": "Pointer Events: pe-lg-2"
+        },
+        {
+          "name": "pe-lg-3",
+          "description": "Pointer Events: pe-lg-3"
+        },
+        {
+          "name": "pe-lg-4",
+          "description": "Pointer Events: pe-lg-4"
+        },
+        {
+          "name": "pe-lg-5",
+          "description": "Pointer Events: pe-lg-5"
+        },
+        {
+          "name": "pe-md-0",
+          "description": "Pointer Events: pe-md-0"
+        },
+        {
+          "name": "pe-md-1",
+          "description": "Pointer Events: pe-md-1"
+        },
+        {
+          "name": "pe-md-2",
+          "description": "Pointer Events: pe-md-2"
+        },
+        {
+          "name": "pe-md-3",
+          "description": "Pointer Events: pe-md-3"
+        },
+        {
+          "name": "pe-md-4",
+          "description": "Pointer Events: pe-md-4"
+        },
+        {
+          "name": "pe-md-5",
+          "description": "Pointer Events: pe-md-5"
+        },
+        {
+          "name": "pe-none",
+          "description": "Pointer Events: pe-none"
+        },
+        {
+          "name": "pe-sm-0",
+          "description": "Pointer Events: pe-sm-0"
+        },
+        {
+          "name": "pe-sm-1",
+          "description": "Pointer Events: pe-sm-1"
+        },
+        {
+          "name": "pe-sm-2",
+          "description": "Pointer Events: pe-sm-2"
+        },
+        {
+          "name": "pe-sm-3",
+          "description": "Pointer Events: pe-sm-3"
+        },
+        {
+          "name": "pe-sm-4",
+          "description": "Pointer Events: pe-sm-4"
+        },
+        {
+          "name": "pe-sm-5",
+          "description": "Pointer Events: pe-sm-5"
+        },
+        {
+          "name": "pe-xl-0",
+          "description": "Pointer Events: pe-xl-0"
+        },
+        {
+          "name": "pe-xl-1",
+          "description": "Pointer Events: pe-xl-1"
+        },
+        {
+          "name": "pe-xl-2",
+          "description": "Pointer Events: pe-xl-2"
+        },
+        {
+          "name": "pe-xl-3",
+          "description": "Pointer Events: pe-xl-3"
+        },
+        {
+          "name": "pe-xl-4",
+          "description": "Pointer Events: pe-xl-4"
+        },
+        {
+          "name": "pe-xl-5",
+          "description": "Pointer Events: pe-xl-5"
+        },
+        {
+          "name": "pe-xxl-0",
+          "description": "Pointer Events: pe-xxl-0"
+        },
+        {
+          "name": "pe-xxl-1",
+          "description": "Pointer Events: pe-xxl-1"
+        },
+        {
+          "name": "pe-xxl-2",
+          "description": "Pointer Events: pe-xxl-2"
+        },
+        {
+          "name": "pe-xxl-3",
+          "description": "Pointer Events: pe-xxl-3"
+        },
+        {
+          "name": "pe-xxl-4",
+          "description": "Pointer Events: pe-xxl-4"
+        },
+        {
+          "name": "pe-xxl-5",
+          "description": "Pointer Events: pe-xxl-5"
+        },
+        {
+          "name": "position-absolute",
+          "description": "Position: position-absolute"
+        },
+        {
+          "name": "position-fixed",
+          "description": "Position: position-fixed"
+        },
+        {
+          "name": "position-relative",
+          "description": "Position: position-relative"
+        },
+        {
+          "name": "position-static",
+          "description": "Position: position-static"
+        },
+        {
+          "name": "position-sticky",
+          "description": "Position: position-sticky"
+        },
+        {
+          "name": "rounded",
+          "description": "Border Radius: rounded"
+        },
+        {
+          "name": "rounded-0",
+          "description": "Border Radius: rounded-0"
+        },
+        {
+          "name": "rounded-1",
+          "description": "Border Radius: rounded-1"
+        },
+        {
+          "name": "rounded-2",
+          "description": "Border Radius: rounded-2"
+        },
+        {
+          "name": "rounded-3",
+          "description": "Border Radius: rounded-3"
+        },
+        {
+          "name": "rounded-4",
+          "description": "Border Radius: rounded-4"
+        },
+        {
+          "name": "rounded-5",
+          "description": "Border Radius: rounded-5"
+        },
+        {
+          "name": "rounded-bottom",
+          "description": "Border Radius: rounded-bottom"
+        },
+        {
+          "name": "rounded-bottom-0",
+          "description": "Border Radius: rounded-bottom-0"
+        },
+        {
+          "name": "rounded-bottom-1",
+          "description": "Border Radius: rounded-bottom-1"
+        },
+        {
+          "name": "rounded-bottom-2",
+          "description": "Border Radius: rounded-bottom-2"
+        },
+        {
+          "name": "rounded-bottom-3",
+          "description": "Border Radius: rounded-bottom-3"
+        },
+        {
+          "name": "rounded-bottom-4",
+          "description": "Border Radius: rounded-bottom-4"
+        },
+        {
+          "name": "rounded-bottom-5",
+          "description": "Border Radius: rounded-bottom-5"
+        },
+        {
+          "name": "rounded-bottom-circle",
+          "description": "Border Radius: rounded-bottom-circle"
+        },
+        {
+          "name": "rounded-bottom-pill",
+          "description": "Border Radius: rounded-bottom-pill"
+        },
+        {
+          "name": "rounded-circle",
+          "description": "Border Radius: rounded-circle"
+        },
+        {
+          "name": "rounded-end",
+          "description": "Border Radius: rounded-end"
+        },
+        {
+          "name": "rounded-end-0",
+          "description": "Border Radius: rounded-end-0"
+        },
+        {
+          "name": "rounded-end-1",
+          "description": "Border Radius: rounded-end-1"
+        },
+        {
+          "name": "rounded-end-2",
+          "description": "Border Radius: rounded-end-2"
+        },
+        {
+          "name": "rounded-end-3",
+          "description": "Border Radius: rounded-end-3"
+        },
+        {
+          "name": "rounded-end-4",
+          "description": "Border Radius: rounded-end-4"
+        },
+        {
+          "name": "rounded-end-5",
+          "description": "Border Radius: rounded-end-5"
+        },
+        {
+          "name": "rounded-end-circle",
+          "description": "Border Radius: rounded-end-circle"
+        },
+        {
+          "name": "rounded-end-pill",
+          "description": "Border Radius: rounded-end-pill"
+        },
+        {
+          "name": "rounded-pill",
+          "description": "Border Radius: rounded-pill"
+        },
+        {
+          "name": "rounded-start",
+          "description": "Border Radius: rounded-start"
+        },
+        {
+          "name": "rounded-start-0",
+          "description": "Border Radius: rounded-start-0"
+        },
+        {
+          "name": "rounded-start-1",
+          "description": "Border Radius: rounded-start-1"
+        },
+        {
+          "name": "rounded-start-2",
+          "description": "Border Radius: rounded-start-2"
+        },
+        {
+          "name": "rounded-start-3",
+          "description": "Border Radius: rounded-start-3"
+        },
+        {
+          "name": "rounded-start-4",
+          "description": "Border Radius: rounded-start-4"
+        },
+        {
+          "name": "rounded-start-5",
+          "description": "Border Radius: rounded-start-5"
+        },
+        {
+          "name": "rounded-start-circle",
+          "description": "Border Radius: rounded-start-circle"
+        },
+        {
+          "name": "rounded-start-pill",
+          "description": "Border Radius: rounded-start-pill"
+        },
+        {
+          "name": "rounded-top",
+          "description": "Border Radius: rounded-top"
+        },
+        {
+          "name": "rounded-top-0",
+          "description": "Border Radius: rounded-top-0"
+        },
+        {
+          "name": "rounded-top-1",
+          "description": "Border Radius: rounded-top-1"
+        },
+        {
+          "name": "rounded-top-2",
+          "description": "Border Radius: rounded-top-2"
+        },
+        {
+          "name": "rounded-top-3",
+          "description": "Border Radius: rounded-top-3"
+        },
+        {
+          "name": "rounded-top-4",
+          "description": "Border Radius: rounded-top-4"
+        },
+        {
+          "name": "rounded-top-5",
+          "description": "Border Radius: rounded-top-5"
+        },
+        {
+          "name": "rounded-top-circle",
+          "description": "Border Radius: rounded-top-circle"
+        },
+        {
+          "name": "rounded-top-pill",
+          "description": "Border Radius: rounded-top-pill"
+        },
+        {
+          "name": "shadow",
+          "description": "Shadow: shadow"
+        },
+        {
+          "name": "shadow-lg",
+          "description": "Shadow: shadow-lg"
+        },
+        {
+          "name": "shadow-none",
+          "description": "Shadow: shadow-none"
+        },
+        {
+          "name": "shadow-sm",
+          "description": "Shadow: shadow-sm"
+        },
+        {
+          "name": "start-0",
+          "description": "Position Offset: start-0"
+        },
+        {
+          "name": "start-100",
+          "description": "Position Offset: start-100"
+        },
+        {
+          "name": "start-50",
+          "description": "Position Offset: start-50"
+        },
+        {
+          "name": "top-0",
+          "description": "Position Offset: top-0"
+        },
+        {
+          "name": "top-100",
+          "description": "Position Offset: top-100"
+        },
+        {
+          "name": "top-50",
+          "description": "Position Offset: top-50"
+        },
+        {
+          "name": "translate-middle",
+          "description": "Utility: translate-middle"
+        },
+        {
+          "name": "translate-middle-x",
+          "description": "Utility: translate-middle-x"
+        },
+        {
+          "name": "translate-middle-y",
+          "description": "Utility: translate-middle-y"
+        },
+        {
+          "name": "user-select-all",
+          "description": "User Select: user-select-all"
+        },
+        {
+          "name": "user-select-auto",
+          "description": "User Select: user-select-auto"
+        },
+        {
+          "name": "user-select-none",
+          "description": "User Select: user-select-none"
+        },
+        {
+          "name": "vh-100",
+          "description": "Sizing: vh-100"
+        },
+        {
+          "name": "visible",
+          "description": "Visibility: visible"
+        },
+        {
+          "name": "vw-100",
+          "description": "Sizing: vw-100"
+        },
+        {
+          "name": "w-100",
+          "description": "Sizing: w-100"
+        },
+        {
+          "name": "w-25",
+          "description": "Sizing: w-25"
+        },
+        {
+          "name": "w-50",
+          "description": "Sizing: w-50"
+        },
+        {
+          "name": "w-75",
+          "description": "Sizing: w-75"
+        },
+        {
+          "name": "w-auto",
+          "description": "Sizing: w-auto"
+        },
+        {
+          "name": "z-0",
+          "description": "Z-index: z-0"
+        },
+        {
+          "name": "z-1",
+          "description": "Z-index: z-1"
+        },
+        {
+          "name": "z-2",
+          "description": "Z-index: z-2"
+        },
+        {
+          "name": "z-3",
+          "description": "Z-index: z-3"
+        },
+        {
+          "name": "z-n1",
+          "description": "Z-index: z-n1"
+        }
+      ]
+    }
+  ]
+}

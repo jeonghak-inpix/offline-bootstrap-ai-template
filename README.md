@@ -291,3 +291,28 @@ git push -u origin main
 - 자동 생성된 HTML 파일 (`admin.html`, `shop.html` 등)도 제외됨
   - DSL 파일만 저장하고 필요 시 재생성
 - `public/index.html`은 기본 템플릿으로 포함됨
+
+---
+
+## 📚 문서 가이드
+
+### 🎯 핵심 문서 (시작하기)
+- **📖 DSL 완전 가이드**: `docs/DSL_GUIDE.md` ⭐⭐⭐
+  - 모든 DSL 명령어 통합 (ADD, BEFORE, AFTER, INSIDE, REPLACE, GROUP, REMOVE, CLEAR)
+  - 실전 예시 포함
+  - **가장 먼저 읽어야 할 문서!**
+- **🚀 빠른 시작**: `docs/QUICK_START.md`
+- **⚙️ 전체 설정**: `docs/SETUP_COMPLETE_GUIDE.md`
+
+### 🤖 AI 사용 가이드
+- **Cursor AI**: `docs/CURSOR_AI_WORKFLOW.md` (가장 간단!)
+- **온라인 AI**: `docs/ONLINE_AI_GUIDE.md` (OpenAI, Claude, Gemini)
+- **RAG 시스템**: `docs/RAG_SETUP_GUIDE.md`
+- **AI 비교**: `docs/AI_COMPARISON.md`
+
+### 🛠️ 기타 문서
+- **자동 포맷팅**: `docs/AUTO_FORMAT.md`
+- **아키텍처**: `docs/ARCHITECTURE.md`
+- **컴포넌트 스펙**: `scripts/prompt.txt`
+- **카드-모달 연동**: `docs/CARD_MODAL_GUIDE.md`
+- **아카이브**: `docs/archive/` (이전 분산된 문서들)

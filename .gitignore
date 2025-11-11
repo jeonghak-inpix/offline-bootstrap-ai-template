@@ -27,7 +27,8 @@ Thumbs.db
 Desktop.ini
 
 # IDE / 에디터
-.vscode/
+# .vscode/ - IntelliSense 설정 포함하므로 커밋함 (주석 처리)
+!.vscode/
 .idea/
 *.swp
 *.swo

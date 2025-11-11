@@ -26,3 +26,7 @@ docs/bootstrap-index.json
 # Bootstrap 라이브러리
 public/vendor/
 
+# DSL 파일 (커스텀 문법)
+*.dsl
+scripts/*.dsl
+

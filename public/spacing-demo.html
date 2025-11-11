@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spacing-demo - Bootstrap Template</title>
+    <!-- 오프라인 자산(직접 복사 필요) -->
+    <link rel="stylesheet" href="/public/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/public/vendor/bootstrap-icons/bootstrap-icons.css" />
+    <style>
+      body {
+        padding-bottom: 48px;
+      }
+      .container {
+        max-width: 1140px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SLOT:Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary mb-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Spacing Demo</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#">홈</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">테스트</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-4">
+      <!-- SLOT:Hero -->
+      <div class="p-5 mb-4 bg-light rounded-3">
+        <div class="container-fluid py-5">
+          <h1 class="display-5 fw-bold">Spacing 데모</h1>
+          <p class="col-md-8 fs-4">패딩과 마진 제어</p>
+        </div>
+      </div>
+      <!-- SLOT:Main -->
+      <button class="btn btn-success mt-2 mb-3 mx-4">여러 spacing</button>
+      <button class="btn btn-primary m-3">마진 있는 버튼</button>
+      <div class="alert alert-success p-5" role="alert">패딩 큰 알림</div>
+      <div class="alert alert-info mt-4" role="alert">상단 마진</div>
+      <div class="card h-100 mt-3 mb-5 px-4">
+        <div class="card-body">
+          <h5 class="card-title">개별 지정</h5>
+          <p class="card-text">mt=3, mb=5, px=4</p>
+        </div>
+      </div>
+      <div class="card h-100 px-5">
+        <div class="card-body">
+          <h5 class="card-title">패딩 horizontal</h5>
+          <p class="card-text">px=5</p>
+        </div>
+      </div>
+      <div class="card h-100 my-5">
+        <div class="card-body">
+          <h5 class="card-title">마진 top/bottom</h5>
+          <p class="card-text">my=5</p>
+        </div>
+      </div>
+      <div class="card h-100 p-4">
+        <div class="card-body">
+          <h5 class="card-title">패딩 카드</h5>
+          <p class="card-text">p=4 (전체 패딩)</p>
+        </div>
+      </div>
+      <div class="card h-100 m-3">
+        <div class="card-body">
+          <h5 class="card-title">마진 카드</h5>
+          <p class="card-text">m=3 (전체 마진)</p>
+        </div>
+      </div>
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">기본 카드</h5>
+          <p class="card-text">spacing 없음</p>
+        </div>
+      </div>
+    </main>
+    <!-- SLOT:Footer -->
+
+    <script defer src="/public/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+{
+  // Formatter 설정
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // HTML IntelliSense
+  "html.autoClosingTags": true,
+  "html.suggest.html5": true,
+
+  // Bootstrap IntelliSense
+  "html.customData": [".vscode/bootstrap-html.json"],
+
+  // Emmet에 Bootstrap 클래스 추가
+  "emmet.includeLanguages": {
+    "html": "html"
+  },
+  "emmet.preferences": {
+    "css.propertyEnd": ";"
+  },
+
+  // Path IntelliSense
+  "path-intellisense.mappings": {
+    "/public": "${workspaceFolder}/public"
+  },
+
+  // DSL 파일 설정
+  "files.associations": {
+    "*.dsl": "dsl"
+  },
+
+  // DSL 언어 설정
+  "dsl.editor.formatOnSave": false,
+
+  // Cursor AI에게 Bootstrap 문서 참조 권장
+  "cursor.aiHints": [
+    "Bootstrap 5.3 클래스를 사용할 때는 docs/bootstrap-components-reference.md를 참조하세요"
+  ]
+}
